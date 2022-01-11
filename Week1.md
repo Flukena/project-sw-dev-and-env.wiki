@@ -110,10 +110,11 @@
 - ไม่ support IOS และ Android
 
 ## Tools ที่เลือก
-ID | Name | Rank
--- | ---- | ----
-1 | Tom Preston-Werner | Awesome
-2 | Albert Einstein | Nearly as awesome
+ID | ชื่อ | ข้อดี | ข้อเสีย
+-- | ---- | ---- | ----
+1 | Tom Preston-Werner | Awesome | test
+2 | Albert Einstein | Nearly as awesome | test
+3 | Albert Einstein | Nearly as awesome | test
 
 ## เปรียบเทียบ Tools
 
