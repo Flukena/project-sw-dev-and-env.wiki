@@ -118,9 +118,8 @@ ID | ชื่อ | ข้อดี | ข้อเสีย
 -- | ---- | ---- | ----
 1 | Asana | Awesome | test
 2 | Github | Nearly as awesome | test
-3 | Redmine | - รองรับหลายภาษา
-- มี Wiki และ Forum ให้ในทุกๆ Project อีกทั้งยังสามารถติดตามเวลาในการพัฒนา
-- สนับสนุน Multiple Project  | - บางครั้งการ notification ที่เข้ามาผ่านทาง email อาจล่าช้าหรือไม่มาเลย
+3 | Redmine | * รองรับหลายภาษา * มี Wiki และ Forum ให้ในทุกๆ Project อีกทั้งยังสามารถติดตามเวลาในการพัฒนา
+* สนับสนุน Multiple Project  | - บางครั้งการ notification ที่เข้ามาผ่านทาง email อาจล่าช้าหรือไม่มาเลย
 - เหมาะกับธรุกิจระดับบเล็กถึงกลางไม่สามารถไปใน scope ที่ใหญ่กว่านั้น
 - ไม่ support IOS และ Android
 
