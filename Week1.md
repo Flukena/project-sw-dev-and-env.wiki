@@ -17,7 +17,8 @@
  3. มีบริการทั้งเว็บไซต์และยังรองรับ windows,mac os 
 
 
-[[asana|https://asana.com/]] คือ  Project Management ที่ทีมสามารถทำงานร่วมกันได้อย่างง่ายดายภายใน Platform เดียว สามารถเชื่อมต่อกับแอปพลิเคชัน Productivity ตัวอื่นๆได้ สามารถรวบรวมสถิติและข้อมูล Performance ของสมาชิกด้วย 
+[[asana|https://asana.com/]] คือ  Project Management ที่ทีมสามารถทำงานร่วมกันได้อย่างง่ายดายภายใน Platform เดียว สามารถเชื่อมต่อกับแอปพลิเคชัน Productivity ตัวอื่นๆได้ สามารถรวบรวมสถิติและข้อมูล Performance ของสมาชิกด้วย
+ 
 คุณสมบัติและความสามารถของ Asana
 - Task Management System
 - Board or List View
