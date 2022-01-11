@@ -8,4 +8,4 @@
 5.[[notion|https://www.notion.so/]]
 
 
-[[github|https://github.com/]]\ คืออะไร
+[[Github|https://github.com/]]  คืออะไร
