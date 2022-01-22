@@ -7,5 +7,6 @@
 * Record Page
 * Asset Page
 * Account Page
+![](https://scontent.fbkk8-4.fna.fbcdn.net/v/t1.15752-9/271490279_629138201723560_7338650083905554624_n.png?_nc_cat=100&ccb=1-5&_nc_sid=ae9488&_nc_ohc=ZvKHogeg6_8AX84CxTI&_nc_ht=scontent.fbkk8-4.fna&oh=03_AVK1oE5AruW2Oc-mDEpfX9D2xQ_HlOLXfQXoNGeHegcRXA&oe=62118B12)
 
 ## Acceptance tests
