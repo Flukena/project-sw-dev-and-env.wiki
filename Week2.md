@@ -1,5 +1,5 @@
 ## User Flow
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![](file:///C:/Users/surawit/Desktop/userflow.PNG)
 ## UI Flow
 
 ## Acceptance tests
