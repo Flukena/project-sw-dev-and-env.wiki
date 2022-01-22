@@ -4,7 +4,7 @@
 * Main Page
 * Coin Page
 * Record Page
-* Finance Page
+* Asset Page
 * Account Page
 
 ## Acceptance tests
