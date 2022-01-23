@@ -81,6 +81,6 @@
 
 ## บันทึกการเทรด
 ### User Flow
-<img src="https://file.fm/f/uvw3np2x2" width="400">
+<img src="https://file.fm/thumb_show.php?i=uvw3np2x2" width="400">
 ### UI Flow
 ### Acceptance Test
