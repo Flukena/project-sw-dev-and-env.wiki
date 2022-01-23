@@ -10,6 +10,11 @@
 * UI Flow
 
 ![](https://files.fm/thumb_show.php?i=72gwc53yh)
+![](https://files.fm/thumb_show.php?i=29dyc9zny)
+![](https://files.fm/thumb_show.php?i=kekw6ergy)
+![](https://files.fm/thumb_show.php?i=ktyawdrus)
+![](https://files.fm/thumb_show.php?i=nkxbx3pfh)
+
 * Acceptance Test
 ## บัญชีผู้ใช้
 * User Flow
