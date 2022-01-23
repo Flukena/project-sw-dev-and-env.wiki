@@ -16,7 +16,7 @@ Main Page
 
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65).
 
-ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้อีกด้วย
+ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้
 
 User Account Page
 
@@ -33,6 +33,8 @@ Edit User Information Page
 Password Changer Page
 
 ![](https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/271461664_330156515657690_4711775944972251534_n.png?_nc_cat=109&ccb=1-5&_nc_sid=ae9488&_nc_ohc=y1cw_Sm0i0QAX8jq_fc&_nc_ht=scontent.fbkk9-2.fna&oh=03_AVIe6yTz5_vd5qzbcyzrqeFMtaguV4q8mk64OME0ZYc4Tg&oe=6212CABA)
+
+ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จส้นไปด้วยดี
 
 * Acceptance Test
 ## บันทึกการเทรด
