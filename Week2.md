@@ -12,7 +12,7 @@
 
 * Your Assets <br/>
 เป็นหน้าในส่วนที่ผู้ใช้งานจะสามารถดูข้อมูลของเหรียญที่ตนเองได้มีการครอบครอง โดยบอกข้อมูลทำคัญต่างๆเช่น มูลค่า, จำนวนเหรียญ, สัดส่วนการถือเหรียญ, อัตราการกำไร/ขาดทุน, มูลค่า ณ ปัจจุบัน เเละอื่นๆ <br/>
-<img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="250"/> <br/>
+<img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="400"/> <br/>
 
 * Acceptance Test
 
