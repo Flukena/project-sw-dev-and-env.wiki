@@ -6,6 +6,9 @@
 * UI Flow
 
 ![](https://files.fm/thumb_show.php?i=bf69vsstt)
+* Main Page
+![](https://files.fm/thumb_show.php?i=g2b5hu3u6)
+
 * Acceptance Test
 ## ดูข้อมูลของเหรียญ
 * User Flow
