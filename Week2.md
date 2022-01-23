@@ -40,8 +40,8 @@ Password Changer Page
 
 | Test Topic  | Test Output |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| กดจากหน้า Main Page ไปหน้า User Account  | PASS  |
+| ข้อมูลที่แสดงนั้นถูกต้องและครบถ้วน  | PASS  |
 
 ## บันทึกการเทรด
 * User Flow
