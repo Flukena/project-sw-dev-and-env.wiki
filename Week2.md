@@ -1,4 +1,4 @@
-# All Feature
+# # All Feature
 ## บัญชีแบบง่าย
 * User Flow
 * UI Flow
@@ -37,6 +37,12 @@ Password Changer Page
 ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี
 
 * Acceptance Test
+
+| Test Topic  | Test Output |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 ## บันทึกการเทรด
 * User Flow
 * UI Flow
