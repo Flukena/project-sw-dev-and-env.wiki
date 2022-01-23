@@ -7,6 +7,7 @@
 
 ![](https://files.fm/thumb_show.php?i=bf69vsstt)
 * Main Page
+เป็นหน้าเเรกที่ผู้ใช้งานเข้ามาเเล้วจะเห็นในส่วนของเหรียญต่างๆ โดยบอกทั้งหมดที่มี ไม่ได้เฉพาะเจาะจง
 ![](https://files.fm/thumb_show.php?i=g2b5hu3u6)
 
 * Acceptance Test
