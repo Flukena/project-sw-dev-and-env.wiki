@@ -10,9 +10,22 @@
 * UI Flow
 
 ![](https://files.fm/thumb_show.php?i=72gwc53yh)
+
+Main Page
+
 ![](https://files.fm/thumb_show.php?i=29dyc9zny)
+
+ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบ
+
+Coin Page
+
 ![](https://files.fm/thumb_show.php?i=kekw6ergy)
+
+Search Coin Page
+
 ![](https://files.fm/thumb_show.php?i=ktyawdrus)
+
+
 ![](https://files.fm/thumb_show.php?i=nkxbx3pfh)
 
 * Acceptance Test
