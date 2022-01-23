@@ -21,11 +21,13 @@ Coin Page
 
 ![](https://files.fm/thumb_show.php?i=kekw6ergy)
 
+ในหน้า Coin Page โดยในส่งนของหน้านี้จะเป็นหน้าที่มีการแสดงในส่วนของข้อมูลของเหรียญนั้นๆ
 
 Search Coin Page
 
 ![](https://files.fm/thumb_show.php?i=ktyawdrus)
 
+โดยเราจะสามารถหาข้อมูลของเหรียญได้จากการหาชื่อ
 
 ![](https://files.fm/thumb_show.php?i=nkxbx3pfh)
 
