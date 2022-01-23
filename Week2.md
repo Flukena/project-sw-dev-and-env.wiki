@@ -1,19 +1,18 @@
 # # All Feature
 ## บัญชีแบบง่าย
-* User Flow
+* User Flow <br/>
+<img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="400"/> <br/>
 
-![](https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view)
-* UI Flow
+* UI Flow <br/>
+<img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="400"/> <br/>
 
-![](https://files.fm/thumb_show.php?i=bf69vsstt)
-* Main Page
-เป็นหน้าเเรกที่ผู้ใช้งานเข้ามาเเล้วจะเห็นในส่วนของเหรียญต่างๆ โดยบอกทั้งหมดที่มี ไม่ได้เฉพาะเจาะจง
+* Main Page <br/>
+เป็นหน้าเเรกที่ผู้ใช้งานเข้ามาเเล้วจะเห็นในส่วนของเหรียญต่างๆ โดยบอกทั้งหมดที่มี ไม่ได้เฉพาะเจาะจง <br/>
+<img src="https://files.fm/thumb_show.php?i=g2b5hu3u6" width="400"/> <br/>
 
-![](https://files.fm/thumb_show.php?i=g2b5hu3u6)
-* Your Assets
-เป็นหน้าในส่วนที่ผู้ใช้งานจะสามารถดูข้อมูลของเหรียญที่ตนเองได้มีการครอบครอง โดยบอกข้อมูลทำคัญต่างๆเช่น มูลค่า, จำนวนเหรียญ, สัดส่วนการถือเหรียญ, อัตราการกำไร/ขาดทุน, มูลค่า ณ ปัจจุบัน เเละอื่นๆ
-
-![](https://files.fm/thumb_show.php?i=farjwdwzf)
+* Your Assets <br/>
+เป็นหน้าในส่วนที่ผู้ใช้งานจะสามารถดูข้อมูลของเหรียญที่ตนเองได้มีการครอบครอง โดยบอกข้อมูลทำคัญต่างๆเช่น มูลค่า, จำนวนเหรียญ, สัดส่วนการถือเหรียญ, อัตราการกำไร/ขาดทุน, มูลค่า ณ ปัจจุบัน เเละอื่นๆ <br/>
+<img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="250"/> <br/>
 
 * Acceptance Test
 
@@ -28,30 +27,30 @@
 
 ## ดูข้อมูลของเหรียญ
 * User Flow
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=49nr6ewyh)
 * UI Flow
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=72gwc53yh)
 
 Main Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=29dyc9zny)
 
 ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบ
 
 Coin Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=kekw6ergy)
 
 ในหน้า Coin Page โดยในส่งนของหน้านี้จะเป็นหน้าที่มีการแสดงในส่วนของข้อมูลของเหรียญนั้นๆ
 
 Search Coin Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=ktyawdrus)
 
 โดยเราจะสามารถหาข้อมูลของเหรียญได้จากการหาชื่อ
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://files.fm/thumb_show.php?i=nkxbx3pfh)
 
 * Acceptance Test
@@ -65,29 +64,29 @@ Search Coin Page
 
 ## บัญชีผู้ใช้
 * User Flow
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271469550_351788189816725_1969535353212235547_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=UZu3xFIaG2UAX8cxYXj&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVK8DkkL5Ryh0A2hHPoCCYABXz9UGCgzxNHAdkxN5tImQw&oe=62109027)
 * UI Flow
 Main Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65).
 
 ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้
 
 User Account Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/271836914_474992927526862_328296489439885496_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yfspkffGLNQAX9FZ_Fm&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIW-7c7qjepmv6sUp1M_WUrLGRkFbwCdfiTsoTOA9LN-w&oe=62121FB2)
 
 ภายในหน้า User Account ทาง customer สามารถตรวจสอบข้อมูลของตนทั้ง ชื่อ นามสกุล รูปโปรไฟล์ และ account balance 
 
 Edit User Information Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272046257_335727761816988_7487156076306327305_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=2XqZVvZyyHAAX-CzpWK&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVI6Ru9wzK5Ea5owYqFeJ2VE7BWXVi2pFIHInB-970rnTg&oe=62130765)
 
 หน้า Edit User Information คือหน้าที่ customer จะสามารถแก้ไขข้อมูลของตนได้ทั้งในส่วนของ ชื่อ นามสกุลและรูปโปรไฟล์
 
 Password Changer Page
-
+<img src="https://github.com/your_image.png" width="250"/>
 ![](https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/271461664_330156515657690_4711775944972251534_n.png?_nc_cat=109&ccb=1-5&_nc_sid=ae9488&_nc_ohc=y1cw_Sm0i0QAX8jq_fc&_nc_ht=scontent.fbkk9-2.fna&oh=03_AVIe6yTz5_vd5qzbcyzrqeFMtaguV4q8mk64OME0ZYc4Tg&oe=6212CABA)
 
 ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี
