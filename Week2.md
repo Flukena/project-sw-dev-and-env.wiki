@@ -1,6 +1,8 @@
 # # All Feature
 ## บัญชีแบบง่าย
 * User Flow
+
+![](https://files.fm/f/v3ucd9us2)
 * UI Flow
 * Acceptance Test
 ## ดูข้อมูลของเหรียญ
