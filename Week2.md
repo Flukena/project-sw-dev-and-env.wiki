@@ -8,6 +8,8 @@
 
 ![](https://files.fm/thumb_show.php?i=49nr6ewyh)
 * UI Flow
+
+![](https://files.fm/thumb_show.php?i=72gwc53yh)
 * Acceptance Test
 ## บัญชีผู้ใช้
 * User Flow
