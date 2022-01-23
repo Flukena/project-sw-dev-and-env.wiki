@@ -84,14 +84,14 @@
 <img src="https://file.fm/thumb_show.php?i=uvw3np2x2" width="400"><br>
 
 ### UI Flow
-1. หน้าต่างเข้าสู่หน้าต่างบันทึกการเทรด
+1. หน้าต่างเข้าสู่หน้าต่างบันทึกการเทรด<Br>
 <img src="https://file.fm/thumb_show.php?i=jgz373434" width="400"><br>
 
-2. หน้าต่างใส่ข้อมูลการเทรด
+2. หน้าต่างใส่ข้อมูลการเทรด<Br>
 <img src="https://file.fm/thumb_show.php?i=t5mdnq89p" width="400"><br>
-3. หน้าต่างแสดงประวัติการบันการเทรด
+3. หน้าต่างแสดงประวัติการบันการเทรด<Br>
 <img src="https://file.fm/thumb_show.php?i=4cttn7k65" width="400"><br>
-### Acceptance Test
+### Acceptance Test<Br>
 | Test Topic  | Test Output |
 | ------------- | ------------- |
 |Date 20/12/2022|Pass|
