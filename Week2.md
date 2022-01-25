@@ -1,7 +1,5 @@
 # # All Feature
-
 ## บัญชีแบบง่าย
-
 ### User Flow <br/>
 <img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="400"/> <br/>
 
@@ -28,9 +26,7 @@
 | ทำการลบข้อมูลของเหรียญที่ไม่ต้องการเเล้ว โดยมีการยืนยัน | PASS |
 
 ## ดูข้อมูลของเหรียญ
-
 ### User Flow <br/>
-
 <img src="https://files.fm/thumb_show.php?i=49nr6ewyh" width="400"/> <br/>
 
 ### UI Flow <br/>
@@ -55,9 +51,7 @@
 | เเสดงข้อมูลของเหรียญที่ค้นหา  | PASS  |
 
 ## บัญชีผู้ใช้
-
 ### User Flow <br/> 
-
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271469550_351788189816725_1969535353212235547_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=UZu3xFIaG2UAX8cxYXj&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVK8DkkL5Ryh0A2hHPoCCYABXz9UGCgzxNHAdkxN5tImQw&oe=62109027" width="400"/> <br/> 
 
 ### UI Flow <br/> 
@@ -86,9 +80,7 @@
 | เปลี่ยนรหัสผ่านโดยกรอกไม่ตรงเงื่อนไข แต่รหัสผ่านใหม่ตรงกัน  | Failed Error Message : กรุณากรอกตั้งค่ารหัสให้ตรงกับเงื่อนไขที่กำหนด |
 
 ## บันทึกการเทรด
-
 ### User Flow
-
 <img src="https://file.fm/thumb_show.php?i=uvw3np2x2" width="400"><br>
 
 ### UI Flow
