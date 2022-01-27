@@ -29,10 +29,12 @@
 ### User Flow <br/>
 <img src="https://files.fm/thumb_show.php?i=49nr6ewyh" width="400"/> <br/>
 
+
+
 ### UI Flow <br/>
 <img src="https://files.fm/thumb_show.php?i=72gwc53yh" width="400"/> <br/>
 
-1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบ <br/>
+1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบโดยในส่วนของหน้านี้จะมีไว้ใช้แสดงในส่วนของหน้า Main จะมีการแสดงข้อมูลข้อมูลของเหรียญที่ผู้ใช้มีการเลือกไว้ดูก่อน <br/>
 <img src="https://files.fm/thumb_show.php?i=29dyc9zny" width="400"/> <br/>
 
 2. Coin Page : ในหน้า Coin Page โดยในส่งนของหน้านี้จะเป็นหน้าที่มีการแสดงในส่วนของข้อมูลของเหรียญนั้นๆ <br/>
