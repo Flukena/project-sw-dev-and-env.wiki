@@ -6,6 +6,7 @@
   * [[Flow บัญชีแบบง่าย]]
   * [[Flow บันทึกการเทรด]]
 * [[Week3]] Commit message & Branch
+  * [[Commit Message]]
 
 
 # Others
