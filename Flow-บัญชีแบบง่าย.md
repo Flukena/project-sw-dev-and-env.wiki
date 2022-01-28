@@ -1,6 +1,9 @@
 # User Flow <br/>
 <img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="800"/> <br/>
 
+1. Customer เข้ามาใช้งานในส่วนของตัวระบบโดยเข้ามาเจอในส่วนของหน้า Main เป็นส่วนแรก
+2.
+
 # UI Flow <br/>
 <img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="800"/> <br/>
 
