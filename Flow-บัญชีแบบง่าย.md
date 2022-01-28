@@ -2,15 +2,15 @@
 <img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="400"/> <br/>
 
 # UI Flow <br/>
-<img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="400"/> <br/>
+<img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="800"/> <br/>
 
 1. Main Page : 
 เป็นหน้าเเรกที่ผู้ใช้งานเข้ามาเเล้วจะเห็นในส่วนของเหรียญต่างๆ โดยบอกทั้งหมดที่มี ไม่ได้เฉพาะเจาะจง <br/>
-<img src="https://files.fm/thumb_show.php?i=g2b5hu3u6" width="400"/> <br/>
+<img src="https://files.fm/thumb_show.php?i=g2b5hu3u6" width="800"/> <br/>
 
 2. Your Assets : 
 เป็นหน้าในส่วนที่ผู้ใช้งานจะสามารถดูข้อมูลของเหรียญที่ตนเองได้มีการครอบครอง โดยบอกข้อมูลทำคัญต่างๆเช่น มูลค่า, จำนวนเหรียญ, สัดส่วนการถือเหรียญ, อัตราการกำไร/ขาดทุน, มูลค่า ณ ปัจจุบัน เเละอื่นๆ <br/>
-<img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="400"/> <br/>
+<img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="800"/> <br/>
 
 # Acceptance Test 
 
