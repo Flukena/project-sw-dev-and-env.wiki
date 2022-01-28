@@ -21,3 +21,31 @@
 # Acceptance Test 
 
 <img src="https://sv1.picz.in.th/images/2022/01/28/nVipF1.jpg" width="800"/>
+
+
+# Technical
+
+## Frontend
+
+<img src="https://files.fm/thumb_show.php?i=xk28g7xxt" width="800"/> <br/>
+
+### Main Page
+1. Design การออกแบบหน้า Main Page จะมีการออกแบบที่เข้าใจงานโดยเมื่อผู้ใช้เข้ามาดูข้อมูลเหรียญในส่วนหน้า Main ก็จะมีการแสดงข้อมูลโดยรวมที่ผู้ใช้ต้องการรวมไว้ในที่เดียว
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Main Page จะใช้ Docker ในการ Deploy 
+### Coin Page
+1. Design การออกแบบหน้า Coin Page มีการออกแบบโดยจะมีในส่วนของกราฟแสดงข้อมูลการเพิ่มลดของค่าเหรียญและจะมีการแสดงในส่วนของข้อมูลค่าเหรียญในแต่ละวันที่ผ่านมาให้กับตัวผู้ใช้
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Coin Page จะใช้ Docker ในการ Deploy 
+### Comment Coin Page
+1. Design การออกแบบหน้า Comment Coin Page โดยการออกแบบให้ผู้ใช้สามารถนำความรู้ที่มีหรือคำถามมาใส่ไว้ได้โดยมีการออกแบบให้ผู้ใช่สามารถดู Commentของผู้ใช้รายอื่นได้
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Comment Coin Page จะใช้ Docker ในการ Deploy 
+
+## Backend
+
+<img src="https://files.fm/thumb_show.php?i=q2xh3w7ny" width="800"/> <br/>
+
+## Database 
+
+<img src="https://files.fm/thumb_show.php?i=9e9xt8cf7" width="800"/> <br/>
