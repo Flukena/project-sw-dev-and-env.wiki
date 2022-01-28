@@ -23,16 +23,16 @@
 ## Technical
 
 ## Frontend
-1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้ <br/>
+# Main Page <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65" width="250"/> <br/>
 
-2. User Account Page : ภายในหน้า User Account ทาง customer สามารถตรวจสอบข้อมูลของตนทั้ง ชื่อ นามสกุล รูปโปรไฟล์ และ account balance <br/>
+# User Account Page <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/271836914_474992927526862_328296489439885496_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yfspkffGLNQAX9FZ_Fm&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIW-7c7qjepmv6sUp1M_WUrLGRkFbwCdfiTsoTOA9LN-w&oe=62121FB2" width="400"/> <br/>
 
-3. Edit User Information Page : หน้า Edit User Information คือหน้าที่ customer จะสามารถแก้ไขข้อมูลของตนได้ทั้งในส่วนของ ชื่อ นามสกุลและรูปโปรไฟล์ <br/>
+# Edit User Information Page <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272046257_335727761816988_7487156076306327305_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=2XqZVvZyyHAAX-CzpWK&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVI6Ru9wzK5Ea5owYqFeJ2VE7BWXVi2pFIHInB-970rnTg&oe=62130765" width="400"/> <br/>
 
-4. Password Changer Page : ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี <br/>
+# Password Changer Page <br/>
 <img src="https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/271461664_330156515657690_4711775944972251534_n.png?_nc_cat=109&ccb=1-5&_nc_sid=ae9488&_nc_ohc=y1cw_Sm0i0QAX8jq_fc&_nc_ht=scontent.fbkk9-2.fna&oh=03_AVIe6yTz5_vd5qzbcyzrqeFMtaguV4q8mk64OME0ZYc4Tg&oe=6212CABA" width="400"/> <br/>
 
 ## Acceptance Test
