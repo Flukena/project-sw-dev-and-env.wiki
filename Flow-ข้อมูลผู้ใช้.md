@@ -20,6 +20,18 @@
 4. Password Changer Page : ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี <br/>
 <img src="https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/271461664_330156515657690_4711775944972251534_n.png?_nc_cat=109&ccb=1-5&_nc_sid=ae9488&_nc_ohc=y1cw_Sm0i0QAX8jq_fc&_nc_ht=scontent.fbkk9-2.fna&oh=03_AVIe6yTz5_vd5qzbcyzrqeFMtaguV4q8mk64OME0ZYc4Tg&oe=6212CABA" width="800"/> <br/>
 
+## Acceptance Test
+
+| Test Topic  | Test Output |
+| ------------- | ------------- |
+| กดจากหน้า Main Page ไปหน้า User Account  | PASS  |
+| ข้อมูลที่แสดงนั้นถูกต้องและครบถ้วน  | PASS  |
+| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลครบถ้วน  | PASS  |
+| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลไม่ครบ  | Failed Error Message : กรุณากรอกข้อมูลในครบก่อนกดยืนยัน  |
+| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด  | PASS  |
+| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด แต่รหัสผ่านใหม่ไม่ตรงกัน  | Failed Error Message : กรุณากรอกรหัสผ่านใหม่ให้ตรงกัน |
+| เปลี่ยนรหัสผ่านโดยกรอกไม่ตรงเงื่อนไข แต่รหัสผ่านใหม่ตรงกัน  | Failed Error Message : กรุณากรอกตั้งค่ารหัสให้ตรงกับเงื่อนไขที่กำหนด |
+
 ## Technical
 
 ## Frontend
@@ -39,14 +51,3 @@
 ## Technical
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s240x240/271491303_912242166121556_2923678857445981357_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yt34UCFXU9IAX8Br8w2&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIggj3EyPeTAS8sUv8JOrAqF02GIDUgtFjBA6wNiBs9Qw&oe=6219D6DB" width="800"/> <br/>
 
-## Acceptance Test
-
-| Test Topic  | Test Output |
-| ------------- | ------------- |
-| กดจากหน้า Main Page ไปหน้า User Account  | PASS  |
-| ข้อมูลที่แสดงนั้นถูกต้องและครบถ้วน  | PASS  |
-| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลครบถ้วน  | PASS  |
-| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลไม่ครบ  | Failed Error Message : กรุณากรอกข้อมูลในครบก่อนกดยืนยัน  |
-| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด  | PASS  |
-| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด แต่รหัสผ่านใหม่ไม่ตรงกัน  | Failed Error Message : กรุณากรอกรหัสผ่านใหม่ให้ตรงกัน |
-| เปลี่ยนรหัสผ่านโดยกรอกไม่ตรงเงื่อนไข แต่รหัสผ่านใหม่ตรงกัน  | Failed Error Message : กรุณากรอกตั้งค่ารหัสให้ตรงกับเงื่อนไขที่กำหนด |
