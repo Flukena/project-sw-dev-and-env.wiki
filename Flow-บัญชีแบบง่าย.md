@@ -27,7 +27,7 @@
 
 ## Frontend
 
-<img src="https://files.fm/thumb_show.php?i=xk28g7xxt" width="800"/> <br/>
+<img src="https://sv1.picz.in.th/images/2022/01/28/nVRzGu.jpg" width="800"/> <br/>
 
 ### Main Page
 1. Design การออกแบบหน้า Main Page จะมีการออกแบบที่เข้าใจงานโดยเมื่อผู้ใช้เข้ามาดูข้อมูลเหรียญในส่วนหน้า Main ก็จะมีการแสดงข้อมูลโดยรวมที่ผู้ใช้ต้องการรวมไว้ในที่เดียว
