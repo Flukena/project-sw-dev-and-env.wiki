@@ -9,6 +9,7 @@
 <img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="800"/> <br/>
 
 ### โดยในแต่ละหน้าจะมีข้อมูลดังนี้
+
 1. Main Page : 
 เป็นหน้าเเรกที่ผู้ใช้งานเข้ามาเเล้วจะเห็นในส่วนของเหรียญต่างๆ โดยบอกทั้งหมดที่มี ไม่ได้เฉพาะเจาะจง <br/>
 <img src="https://files.fm/thumb_show.php?i=g2b5hu3u6" width="800"/> <br/>
