@@ -44,10 +44,19 @@
 3. Deploy การ Deploy ในส่วนของหน้า Main Page จะใช้ Docker ในการ Deploy
 
 ### User Account Page <br/>
+1. Design การออกแบบหน้า User Account Page จะมีการออกแบบที่เอื้อต่อการตรวจสอบข้อมูลของผู้ใช้ได้ง่าย รายละเอียดต่างๆต้องชัดเจน
+2. Test โดยการ Test ของหน้า User Account Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า User Account Page จะใช้ Docker ในการ Deploy
 
 ### Edit User Information Page <br/>
+1. Design การออกแบบหน้า Edit User Information Page จะมีการออกแบบที่ให้ Customer สามารถแก้ไขข้อมูลต่างๆได้ง่าย
+2. Test โดยการ Test ของหน้า Edit User Information Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Edit User Information Page จะใช้ Docker ในการ Deploy
 
 ### Password Changer Page <br/>
+1. Design การออกแบบหน้า Password Changer Page จะมีการออกแบบที่ให้ Customer สามารถแก้ไขรหัสผ่านโดยต้องทำตามเงื่อนไขจึงจะสามารถเปลี่ยนรหัสผ่านได้
+2. Test โดยการ Test ของหน้า Password Changer Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Password Changer Page จะใช้ Docker ในการ Deploy
 
 ## Backend
 
