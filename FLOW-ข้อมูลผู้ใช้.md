@@ -2,6 +2,11 @@
 ### User Flow <br/> 
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271469550_351788189816725_1969535353212235547_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=UZu3xFIaG2UAX8cxYXj&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVK8DkkL5Ryh0A2hHPoCCYABXz9UGCgzxNHAdkxN5tImQw&oe=62109027" width="400"/> <br/> 
 
+1. Customer เข้าใช้งานที่ Main Page ดูข้อมูลต่างๆของเหรียญ
+2. Customer ไปที่หน้าข้อมูลผู้ใช้เพื่อตรวจสอบรายละเอียดของตนเองเช่น ชื่อ นามสกุล ยอดเงินภายในบัญชี
+3. Customer สามารถแก้ไขข้อมูลส่วนตัวได้อีกทั้งยังสามารถเปลี่ยนรหัสผ่านโดยต้องทำการกรอกรายละเอียดให้ครบถ้วนและถูกต้อง
+4. กดยืนยันการเปลี่ยนรหัสผ่าน เพื่อดำเนินการให้เสร็จสิ้น
+
 ### UI Flow <br/> 
 1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้ <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65" width="250"/> <br/>
