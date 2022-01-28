@@ -7,8 +7,6 @@
   * [[Flow บันทึกการเทรด]]
 * [[Week3]] Commit message & Branch
   * [[Commit Message]]
-
-
 # Others
 * [[Home]]
 * [[Member]]
