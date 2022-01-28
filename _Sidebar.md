@@ -9,3 +9,5 @@
 
 
 # Others
+* [[Home]]
+* [[Member]]
