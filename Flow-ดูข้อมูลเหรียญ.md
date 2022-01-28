@@ -12,7 +12,7 @@
 
 
 # UI Flow <br/>
-<img src="https://files.fm/thumb_show.php?i=72gwc53yh" width="800"/> <br/>
+<img src="https://files.fm/thumb_show.php?i=28wnxbg98" width="800"/> <br/>
 
 
 ### โดยในแต่ละหน้าจะมีข้อมูลดังนี้
