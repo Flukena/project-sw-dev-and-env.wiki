@@ -9,7 +9,7 @@
 
 ## UI Flow <br/> 
 1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้ <br/>
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65" width="800"/> <br/>
+<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65" width="800" height="400"/> <br/>
 
 2. User Account Page : ภายในหน้า User Account ทาง customer สามารถตรวจสอบข้อมูลของตนทั้ง ชื่อ นามสกุล รูปโปรไฟล์ และ account balance <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/271836914_474992927526862_328296489439885496_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yfspkffGLNQAX9FZ_Fm&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIW-7c7qjepmv6sUp1M_WUrLGRkFbwCdfiTsoTOA9LN-w&oe=62121FB2" width="800"/> <br/>
