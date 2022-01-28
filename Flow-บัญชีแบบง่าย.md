@@ -1,7 +1,7 @@
-## User Flow <br/>
+# User Flow <br/>
 <img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="400"/> <br/>
 
-## UI Flow <br/>
+# UI Flow <br/>
 <img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="400"/> <br/>
 
 1. Main Page : 
@@ -12,7 +12,7 @@
 เป็นหน้าในส่วนที่ผู้ใช้งานจะสามารถดูข้อมูลของเหรียญที่ตนเองได้มีการครอบครอง โดยบอกข้อมูลทำคัญต่างๆเช่น มูลค่า, จำนวนเหรียญ, สัดส่วนการถือเหรียญ, อัตราการกำไร/ขาดทุน, มูลค่า ณ ปัจจุบัน เเละอื่นๆ <br/>
 <img src="https://files.fm/thumb_show.php?i=farjwdwzf" width="400"/> <br/>
 
-### Acceptance Test 
+# Acceptance Test 
 
 | Test Topic  | Test Output |
 | ------------- | ------------- |
