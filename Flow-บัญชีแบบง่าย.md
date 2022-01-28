@@ -1,7 +1,7 @@
-### User Flow <br/>
+## User Flow <br/>
 <img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="400"/> <br/>
 
-### UI Flow <br/>
+## UI Flow <br/>
 <img src="https://files.fm/thumb_show.php?i=bf69vsstt" width="400"/> <br/>
 
 1. Main Page : 
