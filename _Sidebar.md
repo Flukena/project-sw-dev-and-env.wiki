@@ -1,6 +1,6 @@
 # Task
 * [[Week1]]
-* * tets
+ * tets
 * [[Week2]]
 * [[Week3]]
 
