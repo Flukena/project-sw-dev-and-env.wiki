@@ -24,7 +24,7 @@
 
 ## Frontend
 ### Main Page <br/>
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272464831_652704642524702_5002407129009229999_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Vz-0kD1XEZwAX9PVo6H&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJaFm7X9DRRKYtNE1WQuFMhHNp62U4yvIunV9XFBh4ZUQ&oe=62134E65" width="800"/> <br/>
+<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271875924_651859706238948_7602271981104473644_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Jx-VISQWj_oAX_YwfDx&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIckgxdcEF4-4ze1vdHPPffbTTziUePaquf2WbWJUSxuQ&oe=62187DC9" width="800"/> <br/>
 
 ### User Account Page <br/>
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/271836914_474992927526862_328296489439885496_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yfspkffGLNQAX9FZ_Fm&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIW-7c7qjepmv6sUp1M_WUrLGRkFbwCdfiTsoTOA9LN-w&oe=62121FB2" width="800"/> <br/>
