@@ -66,21 +66,12 @@
 Field | คำอธิบาย
 :---: | :---:
 id | id สำหรับ
-date |
-symbol |
-id_coin | 
-comment | 
-email | 
-username |
-date_modifire | 
+date | วันที่แสดงความคิดเห็น
+symbol | สัญลักษณ์
+id_coin | ไอดี
+comment | ความคิดเห็น
+email | อีเมล์
+username | username
+date_modifire | วันที่แก้ไขความคิดเห็น
 
-### Review Collection
-Field | คำอธิบาย
-:---: | :---:
-id | id สำหรับ
-type | 
-price | 
-amount | 
-fees | 
-date |
 
