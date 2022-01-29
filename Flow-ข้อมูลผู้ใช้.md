@@ -52,6 +52,6 @@
 
 <img src="https://scontent.fbkk9-3.fna.fbcdn.net/v/t1.15752-9/272117622_319842343413314_2856923100444504228_n.png?_nc_cat=106&ccb=1-5&_nc_sid=ae9488&_nc_ohc=p1DuIpuQxj0AX9VXh8X&_nc_ht=scontent.fbkk9-3.fna&oh=03_AVKUTf6SEsvJTyVOSqgdqejBAnR3KL5KZdpmDkpW93dMMw&oe=621AC689" width="800"/> <br/>
 
-## Technical
+## Database
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s240x240/271491303_912242166121556_2923678857445981357_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yt34UCFXU9IAX8Br8w2&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIggj3EyPeTAS8sUv8JOrAqF02GIDUgtFjBA6wNiBs9Qw&oe=6219D6DB" width="800"/> <br/>
 
