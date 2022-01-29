@@ -22,15 +22,7 @@
 
 ## Acceptance Test
 
-| Test Topic  | Test Output |
-| ------------- | ------------- |
-| กดจากหน้า Main Page ไปหน้า User Account  | PASS  |
-| ข้อมูลที่แสดงนั้นถูกต้องและครบถ้วน  | PASS  |
-| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลครบถ้วน  | PASS  |
-| แก้ไขข้อมูล ภายในหน้า Edit Account แบบกรอกข้อมูลไม่ครบ  | Failed Error Message : กรุณากรอกข้อมูลในครบก่อนกดยืนยัน  |
-| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด  | PASS  |
-| เปลี่ยนรหัสผ่านโดยกรอกตรงเงื่อนไขทั้งหมด แต่รหัสผ่านใหม่ไม่ตรงกัน  | Failed Error Message : กรุณากรอกรหัสผ่านใหม่ให้ตรงกัน |
-| เปลี่ยนรหัสผ่านโดยกรอกไม่ตรงเงื่อนไข แต่รหัสผ่านใหม่ตรงกัน  | Failed Error Message : กรุณากรอกตั้งค่ารหัสให้ตรงกับเงื่อนไขที่กำหนด |
+<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s261x260/272056756_452845349888527_6977150440502013642_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=qK0V0_Ys3bsAX_9kz7d&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIePetPpj1zU1powxEtAZ-WkVJQfZTGJQiec8t1mSLOSQ&oe=621B9AA2" width="800"/> <br/>
 
 ## Technical
 
