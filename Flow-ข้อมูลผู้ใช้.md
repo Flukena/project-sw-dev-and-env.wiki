@@ -11,19 +11,19 @@
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/272173622_365313168295129_5796492933825489676_n.png?_nc_cat=103&ccb=1-5&_nc_sid=aee45a&_nc_ohc=vSjcJk8o_lAAX_8BNoJ&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVK-FxmynAjGJJn8lUVmlx7-N_074O6hzDD_qmsql82EaA&oe=621C8256" width="800"/> <br/> 
 
 1. Main Page : ในหน้า Main Page จะเป็นหน้าแรกที่ customer จะพบก่อนที่จะไปยังหน้าถัดไปอีกทั้งภายในหน้านี้ customer สามารถดู trend ของตลาดได้ <br/>
-<img src="https://www.picz.in.th/image/nXL2aq" width="800" height="400"/> <br/>
+<img src="https://sv1.picz.in.th/images/2022/01/29/nXL2aq.png" width="800" height="400"/> <br/>
 
 
 2. User Account Page : ภายในหน้า User Account ทาง customer สามารถตรวจสอบข้อมูลของตนทั้ง ชื่อ นามสกุล รูปโปรไฟล์ และ account balance <br/>
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/271836914_474992927526862_328296489439885496_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=yfspkffGLNQAX9FZ_Fm&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIW-7c7qjepmv6sUp1M_WUrLGRkFbwCdfiTsoTOA9LN-w&oe=62121FB2" width="800"/> <br/>
+<img src="https://sv1.picz.in.th/images/2022/01/29/nXLsOa.png" width="800"/> <br/>
 
 
 3. Edit User Information Page : หน้า Edit User Information คือหน้าที่ customer จะสามารถแก้ไขข้อมูลของตนได้ทั้งในส่วนของ ชื่อ นามสกุลและรูปโปรไฟล์ <br/>
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s370x247/272046257_335727761816988_7487156076306327305_n.png?_nc_cat=109&ccb=1-5&_nc_sid=aee45a&_nc_ohc=2XqZVvZyyHAAX-CzpWK&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVI6Ru9wzK5Ea5owYqFeJ2VE7BWXVi2pFIHInB-970rnTg&oe=62130765" width="800"/> <br/>
+<img src="https://sv1.picz.in.th/images/2022/01/29/nXLu4z.png" width="800"/> <br/>
 
 
 4. Password Changer Page : ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี <br/>
-<img src="https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/271461664_330156515657690_4711775944972251534_n.png?_nc_cat=109&ccb=1-5&_nc_sid=ae9488&_nc_ohc=y1cw_Sm0i0QAX8jq_fc&_nc_ht=scontent.fbkk9-2.fna&oh=03_AVIe6yTz5_vd5qzbcyzrqeFMtaguV4q8mk64OME0ZYc4Tg&oe=6212CABA" width="800"/> <br/>
+<img src="https://sv1.picz.in.th/images/2022/01/29/nXL6x8.png" width="800"/> <br/>
 
 
 # Acceptance Test
