@@ -24,8 +24,6 @@
 
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s261x260/272056756_452845349888527_6977150440502013642_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=qK0V0_Ys3bsAX_9kz7d&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIePetPpj1zU1powxEtAZ-WkVJQfZTGJQiec8t1mSLOSQ&oe=621B9AA2"  width="800"/> <br/>
 
-## Technical
-
 ## Frontend
 
 <img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271875924_651859706238948_7602271981104473644_n.png?_nc_cat=100&ccb=1-5&_nc_sid=aee45a&_nc_ohc=Jx-VISQWj_oAX_YwfDx&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIckgxdcEF4-4ze1vdHPPffbTTziUePaquf2WbWJUSxuQ&oe=62187DC9" width="800"/> <br/>
