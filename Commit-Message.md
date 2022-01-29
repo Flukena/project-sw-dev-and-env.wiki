@@ -8,23 +8,25 @@ Comment คือส่วนที่ใช้ Commentงานเพิ่ม�
 ***
 
 # Template
-`<Type>: <description>`
+`<Type> : <description>`
 
-`<Type>: <description>(Comment)`
+`<Type> : <description> (Comment)`
 
 
 ***
 
 # Example Type
-Update : ใช้ในกรณีที่ทีมมีการเพิ่มข้อมูลต่างๆลงไป
+Update : ใช้ในกรณีที่ทีมมีการเพิ่มข้อมูลต่างๆลงไป (Comment)
 
-Edit :  ใช้ในกรณีที่ทีมมีการแก้ไขข้อมูลต่างๆลงไป
+Edit : ใช้ในกรณีที่ทีมมีการแก้ไขข้อมูลต่างๆลงไป (Comment)
 
 
 ***
 
 # Example
+Update : Add a add button to the asset page. (Allows users to add coins.)
 
+Edit : Resize the delete buttons on the assets page. (Too small, difficult to use.)
 
 
 
