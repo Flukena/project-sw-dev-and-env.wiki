@@ -28,7 +28,7 @@
 
 # Acceptance Test
 
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s261x260/272056756_452845349888527_6977150440502013642_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=qK0V0_Ys3bsAX_9kz7d&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVIePetPpj1zU1powxEtAZ-WkVJQfZTGJQiec8t1mSLOSQ&oe=621B9AA2"  width="800"/> <br/>
+<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/s261x260/272338373_986627968942401_8215082067425135565_n.png?_nc_cat=108&ccb=1-5&_nc_sid=aee45a&_nc_ohc=AHOzULYNcH4AX_abqi_&_nc_oc=AQkB4YVbu4TxzbN9pKlZJqc0SNLXLkDiIglsRl04BCxJ4a9JYHfgPnZ3WLVoMPWvx3lbktzeZuN3S4-dcRTYe-yy&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVKXHt9SWxcsPJD480VWQF1jG0v5bjFiDoAGbRvLsSStUA&oe=621B367D"  width="800"/> <br/>
 
 # Technical
 ## Frontend
