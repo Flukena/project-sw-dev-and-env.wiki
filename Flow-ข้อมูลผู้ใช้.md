@@ -25,9 +25,7 @@
 4. Password Changer Page : ในหน้าเปลี่ยนรหัสผ่านนั้น customer สามารถจะสามารถเปลี่ยนรหัสผ่านได้แต่ต้องกรอกรายละเอียดให้ครบถ้วน ทั้งรหัสผ่านเก่าและรหัสผ่านใหม่จะต้องเหมือนกันทั้งสองช่อง เพื่อที่จะให้การเปลี่ยนรหัสผ่านนั้นเสร็จสิ้นไปด้วยดี <br/>
 <img src="https://sv1.picz.in.th/images/2022/01/29/nXL6x8.png" width="800"/> <br/>
 
-
 # Acceptance Test
-
 
 <img src="https://sv1.picz.in.th/images/2022/01/29/nXJi5z.png" alt="nXJi5z.png"  width="800"/> <br/>
 
