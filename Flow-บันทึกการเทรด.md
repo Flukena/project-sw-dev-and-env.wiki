@@ -4,7 +4,7 @@
 
 ### UI Flow
 1. หน้าต่างเข้าสู่หน้าต่างบันทึกการเทรด<Br>
-<img src="https://file.fm/thumb_show.php?i=jgz373434" width="400"><br>
+<img src="https://file.fm/thumb_show.php?i=frtk2886t" width="400"><br>
 
 2. หน้าต่างใส่ข้อมูลการเทรด<Br>
 <img src="https://file.fm/thumb_show.php?i=t5mdnq89p" width="400"><br>
