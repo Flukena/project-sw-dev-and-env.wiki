@@ -33,7 +33,7 @@
 # Technical
 ## Frontend
 
-<img src="https://scontent.xx.fbcdn.net/v/t1.15752-9/p206x206/271752976_223121873273595_8559369971801132691_n.png?_nc_cat=101&ccb=1-5&_nc_sid=aee45a&_nc_ohc=v1XKhnvugpwAX9zICg-&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVLzttcjdnpKbaFRDr20GQL5XXwHcRYqvarFAbduuaw1vA&oe=6219FA2A" width="800"/> <br/>
+<https://scontent.xx.fbcdn.net/v/t1.15752-9/p235x165/271855002_636197774329292_6171797430437631930_n.png?_nc_cat=104&ccb=1-5&_nc_sid=aee45a&_nc_ohc=aOpstl8WLdcAX9vsonK&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=03_AVJFWE7_CV3HC3wMnEQcA2e3CpBXyG4Rn0td_Lk7D8SHrg&oe=62197E53" width="800"/> <br/>
 
 ### Main Page <br/>
 1. Design การออกแบบหน้า Main Page จะมีการออกแบบที่เข้าใจงานโดยเมื่อผู้ใช้เข้ามาดูข้อมูลเหรียญในส่วนหน้า Main ก็จะมีการแสดงข้อมูลโดยรวมที่ผู้ใช้ต้องการรวมไว้ในที่เดียว
