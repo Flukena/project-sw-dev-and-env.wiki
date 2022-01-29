@@ -1,6 +1,6 @@
 ## บันทึกการเทรด
 ### User Flow
-<img src="https://file.fm/thumb_show.php?i=uvw3np2x2" width="400"><br>
+<img src="https://fv9-3.failiem.lv/thumb_show.php?i=jjv35cmrc&download_checksum=f4da91a894c0b9e46ff41ffff996d90d9638fbe2&download_timestamp=1643471178" width="400"><br>
 
 ### UI Flow
 1. หน้าต่างเข้าสู่หน้าต่างบันทึกการเทรด<Br>
