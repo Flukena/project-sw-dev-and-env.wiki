@@ -22,3 +22,37 @@
 |Profit/loss 5|Pass|
 |Profit/loss dsa432|Failed Error กรุณากรอกเป็นตัวเลข|
 |Note เข้าด้วยเหตุผล|Pass|
+
+
+### Record Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ record
+symbol | สัญลักษณ์
+username | USERNAME
+email | EMAIL
+dates | วันที่
+
+### Dates Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ
+date | วันที่
+tradelogs | บันทึกการเทรด
+
+
+### Tradelogs Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ tradelogs
+symbol | สัญลักษณ์
+position_size | มูลค่าเทรด
+entry_point | ราคาที่เข้า
+tp | จุดทำกำไร
+sl | จุดตัดกำไร
+p_l | กำไรสุทธิ
+comment | ความเห็นคิดถึง
+time | เวลาเทรด
+
+
+
