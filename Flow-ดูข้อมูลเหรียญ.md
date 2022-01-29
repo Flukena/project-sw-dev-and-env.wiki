@@ -61,3 +61,26 @@
 ## Database 
 
 <img src="https://files.fm/thumb_show.php?i=9e9xt8cf7" width="800"/> <br/>
+
+### Review Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ
+date |
+symbol |
+id_coin | 
+comment | 
+email | 
+username |
+date_modifire | 
+
+### Review Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ
+type | 
+price | 
+amount | 
+fees | 
+date |
+
