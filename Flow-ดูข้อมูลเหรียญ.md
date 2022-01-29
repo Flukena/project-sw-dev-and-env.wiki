@@ -74,4 +74,9 @@ email | อีเมล์
 username | username
 date_modifire | วันที่แก้ไขความคิดเห็น
 
-
+### Coin Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับเหรียญ
+date | วันที่ซื้อ
+symbol | สัญลักษณ์
