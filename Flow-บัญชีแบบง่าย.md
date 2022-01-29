@@ -46,3 +46,32 @@
 ## Database 
 
 <img src="https://files.fm/thumb_show.php?i=9e9xt8cf7" width="800"/> <br/>
+
+### Ezaccount Collection
+Field | คำอธิบาย
+:---: | :---:
+id_account | id สำหรับ
+symbols_id | id สัญลักษณ์
+username | USERNAME
+log_buys | บันทึกการเทรด
+
+
+
+### Symbols Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ สัญลักษณ์
+date | วันที่ซื้อ
+symbol | สัญลักษณ์
+
+### Logs_buys Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ
+type | ซื้อ/ขาย
+price | ราคาที่ซื้อ
+amount | จำนวนที่ซื้อ
+fees | ค่าทำเนียม
+date | วันที่ซื้อ
+
+
