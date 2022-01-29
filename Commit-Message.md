@@ -8,6 +8,7 @@ Comment คือส่วนที่ใช้ Commentงานเพิ่ม�
 ***
 
 # Template
+`<Type>: <description>`
 `<Type>: <description>(Comment)`
 
 
