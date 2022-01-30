@@ -31,7 +31,9 @@ Main Page หน้าต่างเลือกว่าจะไปบัน�
 |Profit/loss dsa432|Failed Error กรุณากรอกเป็นตัวเลข|
 |Note เข้าด้วยเหตุผล|Pass|
 
-
+# Technical
+## Frontend
+<img src="https://file.fm/thumb_show.php?i=94gezhzdr" width="800"/> <br/>
 ### Record Collection
 Field | คำอธิบาย
 :---: | :---:
