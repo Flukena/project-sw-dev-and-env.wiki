@@ -34,6 +34,27 @@ Main Page หน้าต่างเลือกว่าจะไปบัน�
 # Technical
 ## Frontend
 <img src="https://file.fm/thumb_show.php?i=94gezhzdr" width="800"/> <br/>
+### Main Page
+1. Design การออกแบบหน้า Main Page เพื่อให้ผู้ใช้เลือกว่าต้องการบันทึกการเทรดหรือดูประวัติก่อนหน้า
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Main Page จะใช้ Docker ในการ Deploy 
+### User Record Page
+1. Design การออกแบบหน้าต่างเพื่อให้ผู้กรอกข้อมูลการเทรดลงไป และกด save เพื่อบันทึกการเทรด
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Coin Page จะใช้ Docker ในการ Deploy 
+### Record Details
+1. Design การออกแบบหน้า Record Details พวกดูประวัติที่เคยบันทึกเอาไว้
+2. Test โดยการ Test ของหน้า Main Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+3. Deploy การ Deploy ในส่วนของหน้า Comment Coin Page จะใช้ Docker ในการ Deploy 
+
+## Backend
+
+<img src="https://file.fm/thumb_show.php?i=wv6p5r2rz" width="800"/> <br/>
+
+## Database 
+
+<img src="https://file.fm/thumb_show.php?i=yb8zcudkv" width="800"/> <br/>
+
 ### Record Collection
 Field | คำอธิบาย
 :---: | :---:
