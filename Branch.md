@@ -1,5 +1,5 @@
 # Working Process </br>
-เริ่มจาก ให้คนในทีม fork repository หลังจากนั้นให้ clone ลงเครื่องตัวเอง หลังจากพัฒนาเว็ปแอพพลิเคชั่นเสร็จแล้ว ก็ commit และ push ขึ้น github และ ทำการ pull request
+ในขั้นตอนแรก ให้สมาชิกภายในทีม fork repository และหลังจากนั้นให้ทำการ clone ลงเครื่องตัวเอง หลังจากได้ทำการพัฒนาเว็ปแอพพลิเคชั่นเสร็จแล้ว จึง commit และ push ขึ้นบน github และ ทำการ pull request
 
 # Branch Strategy
 * Master 
