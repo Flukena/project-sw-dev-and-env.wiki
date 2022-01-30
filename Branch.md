@@ -3,7 +3,9 @@
 
 # Branch Strategy
 
-https://sv1.picz.in.th/images/2022/01/30/npDs2v.webp
+<img src="https://sv1.picz.in.th/images/2022/01/30/npDs2v.webp" width="800" height="400"/> <br/>
+
+
 * Master 
   * Branch หลัก
 * Develop
