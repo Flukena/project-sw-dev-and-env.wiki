@@ -62,3 +62,22 @@
 
 <img src="https://files.fm/thumb_show.php?i=9e9xt8cf7" width="800"/> <br/>
 
+### Review Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับ
+date | วันที่แสดงความคิดเห็น
+symbol | สัญลักษณ์
+id_coin | ไอดี
+comment | ความคิดเห็น
+email | อีเมล์
+username | username
+date_modifire | วันที่แก้ไขความคิดเห็น
+
+### Coin Collection
+Field | คำอธิบาย
+:---: | :---:
+id | id สำหรับเหรียญ
+date | วันที่ซื้อ
+symbol | สัญลักษณ์
+
