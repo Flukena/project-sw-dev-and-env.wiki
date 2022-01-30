@@ -1,6 +1,6 @@
 ## บันทึกการเทรด
 ### User Flow
-<img src="https://fv9-3.failiem.lv/thumb_show.php?i=jjv35cmrc&download_checksum=f4da91a894c0b9e46ff41ffff996d90d9638fbe2&download_timestamp=1643471178" width="400"><br>
+<img src="https://fv9-3.failiem.lv/thumb_show.php?i=jjv35cmrc&download_checksum=f4da91a894c0b9e46ff41ffff996d90d9638fbe2&download_timestamp=1643471178" width="800"><br>
 1. Customer เข้ามาใช้งานในส่วนของตัวระบบโดยเข้ามาเจอในส่วนของหน้า Main เป็นส่วนแรก
 2. Main Page โดยในส่วนของหน้า Main จะแสดงในส่วนของข้อมูลต่างๆเกี่ยวกับเหรียญที่เราได้มีการเลือกไว้ว่าเราต้องการดูเป็นพิเศษ โดยจะมีการแสดงชื่อ ชื่อย่อ ราคา มูลค่าตลาด ปริมาณ chg ในส่วนของเหรียญที่ผู้ใช้ได้มีการเลือกไว้
 3. เลือกบันทึกการเทรด/ประวัติ
@@ -10,13 +10,13 @@
 ### UI Flow
 1. หน้าต่างเข้าสู่หน้าต่างบันทึกการเทรด<Br>
 Main Page หน้าต่างเลือกว่าจะไปบันทึกการเทรด หรือ ดูประวัติที่เคยบันทึก
-<img src="https://file.fm/thumb_show.php?i=frtk2886t" width="400"><br>
+<img src="https://file.fm/thumb_show.php?i=frtk2886t" width="800"><br>
 2. หน้าต่างใส่ข้อมูลการเทรด<Br>
 เริ่มบันทึกการเทรด ใส่ข้อมูลการเทรดตามที่ระบุ และสามารถบันทึกหรือยกเลิกก็ได้<BR>
-<img src="https://file.fm/thumb_show.php?i=t5mdnq89p" width="400"><br>
+<img src="https://file.fm/thumb_show.php?i=t5mdnq89p" width="800"><br>
 3. หน้าต่างแสดงประวัติการบันการเทรด<Br>
 หน้าต่างแสดงข้อมูลการเทรดของแต่วัน<BR>
-<img src="https://file.fm/thumb_show.php?i=4cttn7k65" width="400"><br>
+<img src="https://file.fm/thumb_show.php?i=4cttn7k65" width="800"><br>
 
 ### Acceptance Test<Br>
 | Test Topic  | Test Output |
