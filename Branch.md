@@ -2,6 +2,8 @@
 ในขั้นตอนแรก ให้สมาชิกภายในทีม fork repository และหลังจากนั้นให้ทำการ clone ลงเครื่องตัวเอง หลังจากได้ทำการพัฒนาเว็ปแอพพลิเคชั่นเสร็จแล้ว จึง commit และ push ขึ้นบน github และ ทำการ pull request
 
 # Branch Strategy
+
+https://sv1.picz.in.th/images/2022/01/30/npDs2v.webp
 * Master 
   * Branch หลัก
 * Develop
