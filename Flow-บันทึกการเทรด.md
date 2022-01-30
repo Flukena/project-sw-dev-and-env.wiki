@@ -19,17 +19,7 @@ Main Page หน้าต่างเลือกว่าจะไปบัน�
 <img src="https://file.fm/thumb_show.php?i=4cttn7k65" width="800"><br>
 
 ### Acceptance Test<Br>
-| Test Topic  | Test Output |
-| ------------- | ------------- |
-|Date 20/12/2022|Pass|
-|Date 20/13|Failed Error กรอกวันที่ไม่ถูกต้อง|
-|Symbol BTCUSDT|Pass|
-|Symbol -%|Failed Error กรอกชื่อสินทรัพย์ ไม่ถูกต้อง|
-|Entry 15 |Pass|
-|Entry %4|Failed Errorกรอกราคาต่ำกว่า 0|
-|Profit/loss 5|Pass|
-|Profit/loss dsa432|Failed Error กรุณากรอกเป็นตัวเลข|
-|Note เข้าด้วยเหตุผล|Pass|
+<img src="https://file.fm/thumb_show.php?i=7zaj7b3tp" width="800"><br>
 
 # Technical
 ## Frontend
