@@ -31,9 +31,6 @@
 <img src="https://files.fm/thumb_show.php?i=c87pw3jpn" width="800"/> <br/>
 
 
-# Acceptance Test
-<img src="https://files.fm/thumb_show.php?i=wzhc46xwr" width="800"/> <br/>
-
 
 # Technical
 
