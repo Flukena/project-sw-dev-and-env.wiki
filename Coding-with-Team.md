@@ -4,6 +4,7 @@
 <img src="https://failiem.lv/thumb_show.php?i=e4e9tp8rj" width="800"><br>
 * [[Commit Message]]
 ## Collaboration with Branch strategy
+(มีการใช่Branchผิดนิดหน่อยขอโทษครับ)
 <img src="https://sv1.picz.in.th/images/2022/01/30/npDs2v.webp" width="800" height="400"/> <br/>
 
 * Master 
