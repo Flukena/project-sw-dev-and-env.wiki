@@ -16,7 +16,7 @@ Main Page หน้าต่างเลือกว่าจะไปบัน�
 <img src="https://file.fm/thumb_show.php?i=wz5wfscnv" width="800"><br>
 3. หน้าต่างแสดงประวัติการบันการเทรด<Br>
 หน้าต่างแสดงข้อมูลการเทรดของแต่วัน<BR>
-<img src="https://file.fm/thumb_show.php?i=4cttn7k65" width="800"><br>
+<img src="https://file.fm/thumb_show.php?i=2wen3sj3j" width="800"><br>
 
 ### Acceptance Test<Br>
 <img src="https://file.fm/thumb_show.php?i=7zaj7b3tp" width="800"><br>
