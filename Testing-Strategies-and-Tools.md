@@ -1,0 +1,27 @@
+Unit Testing 
+Frontend
+- Edit.vue
+- New.vue
+- Show.vue
+- Tasks.vue
+Backend
+- Service Center Service
+- Review Service
+Integration Testing
+Frontend
+- Edit.vue
+- New.vue
+- Show.vue
+- Tasks.vue
+
+Backend
+- Service Module
+- Review Module
+Component Testing
+- ทดสอบ (ว่าสามารถส่งข้อมูลได้มั้ย)
+End-to-End
+
+Frontend
+ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
+Backend
+ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่
