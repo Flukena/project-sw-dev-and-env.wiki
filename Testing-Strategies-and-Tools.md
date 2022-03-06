@@ -6,6 +6,8 @@ Frontend
 - ## New.vue
 - ## Show.vue
 > เมื่อกด Show จะเเสดงข้อมูลทั้งหมดที่อยู่ใน Row ของ Task ที่เราเลือก ผู้ใช้งานจะไม่สามารถเปลี่ยนเเปลงข้อมูลส่วนนี้ได้
+1. ฟหกฟห
+2. asdsa
 - ## Tasks.vue
 Backend
 - Service Center Service
