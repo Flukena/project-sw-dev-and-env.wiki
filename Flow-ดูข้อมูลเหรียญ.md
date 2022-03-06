@@ -1,6 +1,6 @@
 
 # User Flow <br/>
-
+<img src="https://file.fm/f/ccfee4mng" width="800"/> <br/>
 <img src="https://files.fm/thumb_show.php?i=8bmevthwy" width="800"/> <br/>
 
 1. Customer เข้ามาใช้งานในส่วนของตัวระบบโดยเข้ามาเจอในส่วนของหน้า Main เป็นส่วนแรก
