@@ -32,13 +32,23 @@
 
 ## API Get Read Table
 * Controller Layer
- * เป็นส่วนควบคุมการเข้า API ใน Service และ route path /tasks หากได้คำสั่ง get จะแสดงข้อมูล log ทั้งหมด ส่วน /tasks/:taskId จะแสดงเฉพาะ taskID ที่ต้องการ
+ * เป็นส่วนควบคุมการเข้าของ API ในเพื่อเรียก Service และ route path /tasks หากได้ Method get จะแสดงข้อมูล log ทั้งหมด ส่วน /tasks/:taskId จะแสดงเฉพาะ taskID ที่ต้องการ
 * Service Layer
  * เป็นส่วนทำหน้าที่ตาม Request ของ Frontend เพื่อทำคำสั่งเรียกดู Table read_a_task และ list_all_tasks
   * Json Read read_a_task and list_all_tasks
   * <img src="https://files.fm/thumb_show.php?i=8jgfy3yb4" width="400"/>
 * Repository
  * เป็นติดต่อกับ DataBase MongoDB
+
+## API POST PUT DELETE
+ * Controller Layer
+  * เป็นส่วนควบคุมการเข้าของ API ในเพื่อเรียก Service และ 
+   * route path /task Method post จำทำการบันทึกข้อมูลที่ส่งมาจาก frontend ลง Database
+   * route path /tasks/:taskId Method 
+     * put update_a_task ทำหน้าที่ในการแก้ไข Table ตาม taskId
+     * delete delete_a_task ทำหน้าที่การลบ ข้อมูลตาม taskId
+
+ 
 
 
 
