@@ -1,3 +1,27 @@
+# Tools
+### Unit Testing
+
+- Frontend : Cypress
+
+- Backend : Cypress
+
+### Integration Testing
+
+- Frontend : Cypress
+
+- Backend : Cypress
+
+### Component Testing
+
+- Frontend : Cypress
+
+### End-to-End Testing
+
+- Frontend : Cypress
+
+- Backend : Cypress
+
+
 <img src="https://file.fm/thumb_show.php?i=v8rnmcj45" width="400"/> <br/>
 # Frontend
 ## Unit Testing <br/>
