@@ -1,4 +1,4 @@
-*[[Project Structure]]
+* [[Project Structure]]
 
-*[[Testing Strategies and Tools]]
-*[[Testing Result]]
+* [[Testing Strategies and Tools]]
+* [[Testing Result]]
