@@ -24,3 +24,7 @@
 ## Tasks.vue
 
 เป็นส่วนแสดงผลข้อมูลในDatabaseออกมาเป็นในส่วนของตาราง
+
+
+##Backend
+<img src="https://files.fm/f/kveep2cws"width="800" height="400"/>
