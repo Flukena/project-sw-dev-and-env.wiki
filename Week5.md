@@ -4,6 +4,7 @@
 
 * [[Testing Result]]
 
+Line Change & Commit on Wiki
 ID | ชื่อ | Line Change (%) | Commit (%)
 :---: | :---: | :--- | :---
 62070099 | นนทพัทธ์ คูปรีชา | |
@@ -14,4 +15,3 @@ ID | ชื่อ | Line Change (%) | Commit (%)
 62070177 | ศิระ อุ่นอุดมรักษ์ |26%|25%
 62070195 | สากล ธีรสุวรรณจักร |21% |14%
 62070210 | สุระวิชญ์ ศุภรฤทัย |18%|23%
-Line Change & Commit on Wiki
