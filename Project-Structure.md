@@ -27,4 +27,4 @@
 
 
 ##Backend
-<img src="https://files.fm/thumb_show.php?i=ys4d2xkq8" width="800" height="400"/>
+<img src="https://files.fm/thumb_show.php?i=ys4d2xkq8" />
