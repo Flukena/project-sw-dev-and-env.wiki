@@ -32,9 +32,13 @@
 
 ## API Get Read Table
 * Controller Layer
- * เป็นส่วนควบคุมการเข้า API ใน Service และ route path ที่ frontend ส่งมา และจะทำตามคำสั่งของแต่ละ route ที่เตรียมไว้
+ * เป็นส่วนควบคุมการเข้า API ใน Service และ route path /tasks หากได้คำสั่ง get จะแสดงข้อมูล log ทั้งหมด ส่วน /tasks/:taskId จะแสดงเฉพาะ taskID ที่ต้องการ
 * Service Layer
  * เป็นส่วนทำหน้าที่ตาม Request ของ Frontend เพื่อทำคำสั่งเรียกดู Table read_a_task และ list_all_tasks
   * Json Read read_a_task and list_all_tasks
   * <img src="https://files.fm/thumb_show.php?i=8jgfy3yb4" width="400"/>
+* Repository
+ * เป็นติดต่อกับ DataBase MongoDB
+
+
 
