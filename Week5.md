@@ -4,7 +4,7 @@
 
 * [[Testing Result]]
 
-# Line Change & Commit on Wiki
+## Line Change & Commit on Wiki
 ID | ชื่อ | Line Change (%) | Commit (%)
 :---: | :---: | :--- | :---
 62070099 | นนทพัทธ์ คูปรีชา |20% |23%
