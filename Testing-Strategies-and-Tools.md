@@ -1,7 +1,7 @@
 # Unit Testing <br/>
 <img src="https://file.fm/thumb_show.php?i=v8rnmcj45" width="400"/> <br/>
 Frontend
-* ## Edit.vue
+- ## Edit.vue
   * เมื่อกด Edit จะเเสดงข้อมูลทั้งหมดที่อยู่ใน Row ของ Task ที่เราเลือก ผู้ใช้งานสามารถเปลี่ยนเเปลงข้อมูลส่วนนี้เเล้วทำการบันทึกได้
 - ## New.vue
 - ## Show.vue
