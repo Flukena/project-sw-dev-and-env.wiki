@@ -34,7 +34,7 @@
 * Controller Layer
  * เป็นส่วนควบคุมการเข้า API ใน Service และ route path ที่ frontend ส่งมา และจะทำตามคำสั่งของแต่ละ route ที่เตรียมไว้
 * Service Layer
- * เป็นส่วนทำหน้าที่ตาม Request ของ Frontend เพื่อทำคำสั่ง TaskBuiler.create_a_task เพื่อสร้าง log เก็บข้อมูลการเทรด หรือ เรียกดู Log read_a_task
-  * Json Read 
+ * เป็นส่วนทำหน้าที่ตาม Request ของ Frontend เพื่อทำคำสั่งเรียกดู Table read_a_task และ list_all_tasks
+  * Json Read read_a_task and list_all_tasks
   * <img src="https://files.fm/thumb_show.php?i=8jgfy3yb4" width="400"/>
 
