@@ -4,6 +4,8 @@
 
 * [[Testing Result]]
 
+* [[How to run test]]
+
 ## Line Change & Commit on Wiki
 ID | ชื่อ | Line Change (%) | Commit (%)
 :---: | :---: | :--- | :---
