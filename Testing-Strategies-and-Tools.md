@@ -17,6 +17,8 @@ Frontend
   * ทดสอบว่ามีการเปลี่ยน Path ของ URL ที่ลงท้ายด้วย "/tasks/new"
   * ทดสอบว่าเมื่อกด Submit ข้อมูลของ Record ใหม่มีข้อมูลตรงกับ Input ทดสอบที่ป้อนเข้าไป
 <br/>
+
+# Components Testing <br/>
 - Backend
 - Service Center Service
 - Review Service
