@@ -26,10 +26,10 @@
 เป็นส่วนแสดงผลข้อมูลในDatabaseออกมาเป็นในส่วนของตาราง
 
 
-## Backend
+# Backend
 
 <img src="https://files.fm/thumb_show.php?i=ys4d2xkq8" width="800"/>
-
+## API Get Read Table
 * Controller Layer
  * เป็นส่วนควบคุมการเข้า API ใน Service และ route path ที่ frontend ส่งมา และจะทำตามคำสั่งของแต่ละ route ที่เตรียมไว้
 * Service Layer
