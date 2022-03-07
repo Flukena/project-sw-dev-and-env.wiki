@@ -9,7 +9,17 @@
   * [[Commit Message]]
   * [[Branch]]
 * [[Week4]]
+  * [[Killer Feature]]
+  * [Asana](https://app.asana.com/0/1201741134634951/board)
+  * [[Firebase]]
+  * [Deploy](https://traderrecord-8b0c2.web.app/tasks) 
+  * [Demo web](https://www.youtube.com/watch?v=tb5McZy9aGE)
+  * [[Coding with Team]]
 * [[Week5]]
+  * [[Project Structure]]
+  * [[Testing Strategies and Tools]]
+  * [[Testing Result]]
+  * [[How to run test]]
 # Others
 * [[Home]]
 * [[Member]]
