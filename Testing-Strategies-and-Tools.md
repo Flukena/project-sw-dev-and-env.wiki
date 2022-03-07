@@ -3,23 +3,23 @@
 
 - Frontend : Cypress
 
-- Backend : Cypress
+- Backend : Jest
 
 ### Integration Testing
 
 - Frontend : Cypress
 
-- Backend : Cypress
+- Backend : Jest
 
 ### Component Testing
 
-- Frontend : Cypress
+- Frontend : Jest
 
 ### End-to-End Testing
 
 - Frontend : Cypress
 
-- Backend : Cypress
+- Backend : Jest
 
 
 
