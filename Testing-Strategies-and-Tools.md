@@ -48,27 +48,8 @@
   * ทดสอบว่ามีการดึงข้อมูลจาก Database มาเเสดงหรือไม่
   * ทดสอบว่าสามารถเปลี่ยนหน้าเเสดงผลจากหน้า Record ไปหน้า New ได้
   * ทดสอบว่าเมื่อมีการกด Submit จากหน้า New หรือ Edit ข้อมูลนั้นจะได้รับการบันทึกลง Database
+### Backend
+  * เป็นการทดสอบการทำงานของ api โดยมีการเชื่อมต่อ mock up database
 ## End-to-End <br/>
   * ทดสอบการทำงานของระบบทั้งหมดว่าการทำงานติดขัดขั้นตอนใดหรือไม่ ทำงานได้ถูกต้องตามที่ออกเเบบไว้หรือไม่
-<br/>
-- Backend
-- Service Center Service
-- Review Service
-Integration Testing
-Frontend
-- Edit.vue
-- New.vue
-- Show.vue
-- Tasks.vue
-
-Backend
-- Service Module
-- Review Module
-Component Testing
-- ทดสอบ (ว่าสามารถส่งข้อมูลได้มั้ย)
-End-to-End
-
-Frontend
-ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
-Backend
-ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่
+  * เป็นการทดสอบการทำงานตลอดทั้ง flow 
