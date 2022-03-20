@@ -20,6 +20,7 @@
   * [[Testing Strategies and Tools]]
   * [[Testing Result]]
   * [[How to run test]]
+* [[week6]]
 # Others
 * [[Home]]
 * [[Member]]
