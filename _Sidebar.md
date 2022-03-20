@@ -21,6 +21,7 @@
   * [[Testing Result]]
   * [[How to run test]]
 * [[week6]]
+  * [[Design Pipeline]]
 # Others
 * [[Home]]
 * [[Member]]
