@@ -20,7 +20,7 @@
   * [[Testing Strategies and Tools]]
   * [[Testing Result]]
   * [[How to run test]]
-* [[week6]]
+* [[Week6]]
   * [[Design Pipeline]]
 # Others
 * [[Home]]
