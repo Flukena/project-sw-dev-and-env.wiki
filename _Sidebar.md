@@ -22,6 +22,7 @@
   * [[How to run test]]
 * [[Week6]]
   * [[Design Pipeline]]
+* [[Week7]]
 # Others
 * [[Home]]
 * [[Member]]
