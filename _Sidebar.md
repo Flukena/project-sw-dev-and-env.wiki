@@ -23,6 +23,7 @@
 * [[Week6]]
   * [[Design Pipeline]]
 * [[Week7]]
+  * [[Update pipeline]]
 # Others
 * [[Home]]
 * [[Member]]
