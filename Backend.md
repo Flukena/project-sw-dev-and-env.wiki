@@ -20,59 +20,64 @@
 ``` stage('Unit test') {
             steps {
                 sh 'cd project_dev-tools_server && npm run test'
-            }
-        }
-```
-## Unit test report
-* Stage 4 
-``` stage('Test report Unit test') {
-            steps {
-                 publishHTML([
-                    allowMissing: false, 
-                    alwaysLinkToLastBuild: false, 
-                    keepAll: false, 
-                    reportDir: './project_dev-tools_server', 
-                    reportFiles: 'unit-test.html', 
-                    reportName: 'Unit test report', 
-                    reportTitles: ''
-                ])
-            }
-        }
-```
-## Coverage test report
-* Stage 5
-``` stage('Coverage test report Unit test') {
-            steps {
-                echo 'Coverage test report'
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Coverage Unit Test Report'
+                ]
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
+                        reportName: 'Unit Test Report'
+                ]
             }
         }
 ```
 ## Component test
-* Stage 6
+* Stage 4
 ```  stage('Component test') {
             steps {
                 echo 'npm run component test'
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Coverage Component Test Report'
+                ]
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
+                        reportName: 'Component Test Report'
+                ]
             }
         }
 ```
-## Component test report
-* Stage 7
-``` stage('Test report Component test') {
-            steps {
-                echo 'Test report'
-            }
-        }
+## Code coverage report
+* stage 5
 ```
-## Coverage test report
-* Stage 8
-```  stage('Coverage test report Component test') {
+stage("Code coverage report") {
             steps {
-                echo 'Coverage test report'
+                clover(cloverReportDir: 'project_dev-tools_frontend/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 50, conditionalCoverage: 50, statementCoverage: 50],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
             }
-        }
+}
 ```
 ## Deploy
-* Stage 9 ทำการ Deploy โปรเจค
+* Stage 6 ทำการ Deploy โปรเจค
 ``` stage('Deploy') {
             steps {
                 echo 'Deploy'
