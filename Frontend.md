@@ -10,7 +10,8 @@ stage('Pull code') {
 ```
 ## Download dependency
 * Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง ```cd project_dev-tools_frontend && npm install```
-``` stage('Download dependency') {
+``` 
+stage('Download dependency') {
             steps {
                 sh 'cd project_dev-tools_frontend && npm install'
             }
@@ -18,7 +19,8 @@ stage('Pull code') {
 ```
 ## Unit test
 * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```cd project_dev-tools_frontend && npm run test```
-``` stage('Unit test') {
+``` 
+stage('Unit test') {
             steps {
                 sh 'cd project_dev-tools_frontend && npm run test'
             }
@@ -26,7 +28,8 @@ stage('Pull code') {
 ```
 ## Unit test report
 * Stage 4 
-``` stage('Test report Unit test') {
+``` 
+stage('Test report Unit test') {
             steps {
                  publishHTML([
                     allowMissing: false, 
@@ -42,7 +45,8 @@ stage('Pull code') {
 ```
 ## Coverage test report
 * Stage 5
-``` stage('Coverage test report Unit test') {
+``` 
+stage('Coverage test report Unit test') {
             steps {
                 echo 'Coverage test report'
             }
@@ -58,7 +62,8 @@ stage('Pull code') {
 ```
 ## Component test report
 * Stage 7
-``` stage('Test report Component test') {
+``` 
+stage('Test report Component test') {
             steps {
                 echo 'Test report'
             }
@@ -66,7 +71,8 @@ stage('Pull code') {
 ```
 ## Coverage test report
 * Stage 8
-```  stage('Coverage test report Component test') {
+```  
+stage('Coverage test report Component test') {
             steps {
                 echo 'Coverage test report'
             }
@@ -74,7 +80,8 @@ stage('Pull code') {
 ```
 ## Deploy
 * Stage 9 ทำการ Deploy โปรเจค
-``` stage('Deploy') {
+``` 
+stage('Deploy') {
             steps {
                 echo 'Deploy'
             }
