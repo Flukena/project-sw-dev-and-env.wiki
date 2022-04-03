@@ -54,5 +54,29 @@ COPY . .
 CMD ["npm", "start"]
 ```
 
-### Dockercompose 
+### Docker-compose
+  * 1. เลือกเวอร์ชั่นสำหรับ Docker-compose
+```
+version 3.7
+```
+ * 2. สร้าง Service ใน Docker-compose
+```
+server:
+  app:
+  back:
+```
+* 3. การกำหนดค่าของ Service app
+```
+    container_name: frontend
+    restart: always
+    build: ./project_dev-tools_frontend
+    ports: ['8080:8080']
+```
+ * การกำหนดค่าของ Service back
+```
+    container_name: backend
+    restart: always
+    build: ./project_dev-tools_server
+    ports: ['3000:3000']
 
+```
