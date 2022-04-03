@@ -68,6 +68,7 @@ stage('Component test') {
         }
 ```
 ## Code coverage report
+* stage 5
 ```
 stage("Code coverage report") {
             steps {
@@ -80,7 +81,7 @@ stage("Code coverage report") {
 }
 ```
 ## Deploy
-* Stage 5 ทำการ Deploy โปรเจค
+* Stage 6 ทำการ Deploy โปรเจค
 ``` 
 stage('Deploy') {
             steps {
