@@ -67,7 +67,7 @@ stage('Component test') {
             }
         }
 ```
-## Clover
+## Code coverage report
 ```
 stage("Code coverage report") {
             steps {
