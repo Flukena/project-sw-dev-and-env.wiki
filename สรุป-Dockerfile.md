@@ -45,14 +45,14 @@ COPY package-lock.json .
 ```
 RUN npm install
 ```
-* 5. จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
+ * 5. จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
 ```
 COPY . .
 ```
-* 6. กำหนดคำสั่งสำหรับรัน container
+ * 6. กำหนดคำสั่งสำหรับรัน container
 ```
 CMD ["npm", "start"]
 ```
 
-###Dockercompose 
+### Dockercompose 
 
