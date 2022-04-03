@@ -1,6 +1,6 @@
-* [[Update pipeline]]
+[[Update pipeline]]
 
-* [[สรุป Dockerfile]]
+[[สรุป Dockerfile]]
 
 Docker Image
 
