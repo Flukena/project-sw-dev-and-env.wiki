@@ -24,6 +24,8 @@
   * [[Design Pipeline]]
 * [[Week7]]
   * [[Update pipeline]]
+    * [[Frontend]]
+    * [[Backend]]
 # Others
 * [[Home]]
 * [[Member]]
