@@ -1,5 +1,11 @@
 [[Update pipeline]]
 
+สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/03/28 - 2022/04/03)
+## Line Change & Commit on Wiki
+Date | Build | Build success | Build failure
+:---: | :---: | :--- | :---
+2022/04/3 | 100 | 50 | 50
+
 [[สรุป Dockerfile]]
 
 Docker Image
