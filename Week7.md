@@ -13,7 +13,7 @@ Docker Image
 
 app : https://hub.docker.com/r/flukgoza/team-7-frontend
 
-back : https://hub.docker.com/r/flukgoza/team-7-backend/tags
+back : https://hub.docker.com/r/flukgoza/team-7-backend
 
 ## Line Change & Commit on Wiki
 ID | ชื่อ | Line Change (%) | Commit (%)
