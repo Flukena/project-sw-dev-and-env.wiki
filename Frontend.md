@@ -22,7 +22,7 @@ stage('Download dependency') {
 ``` 
 stage('Unit test') {
             steps {
-                sh 'cd project_dev-tools_frontend && npm run test'
+                sh 'cd project_dev-tools_frontend && npm run test:unit'
                 publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
@@ -47,7 +47,7 @@ stage('Unit test') {
 ```  
 stage('Component test') {
             steps {
-                echo 'npm run component test'
+                sh 'cd project_dev-tools_frontend && npm cypress:run'
                 publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
@@ -67,7 +67,18 @@ stage('Component test') {
             }
         }
 ```
-
+## Clover
+```
+stage("Code coverage report") {
+            steps {
+                clover(cloverReportDir: 'project_dev-tools_frontend/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 50, conditionalCoverage: 50, statementCoverage: 50],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
+            }
+}
+```
 ## Deploy
 * Stage 5 ทำการ Deploy โปรเจค
 ``` 
