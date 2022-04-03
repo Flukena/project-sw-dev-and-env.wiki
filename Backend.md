@@ -1,7 +1,8 @@
 # Backend
 ## Pull Code
 * stage 1 ดึง code มาจาก Branch ```main``` ของโปรเจ็ก
-``` stage('Pull code') {
+``` 
+stage('Pull code') {
             steps {
                 git branch: 'main', url: 'https://github.com/Flukena/project-sw-dev-and-env.git'
             }
@@ -9,7 +10,8 @@
 ```
 ## Download dependency
 * Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง ```cd project_dev-tools_server && npm install```
-``` stage('Download dependency') {
+``` 
+stage('Download dependency') {
             steps {
                 sh 'cd project_dev-tools_server && npm install'
             }
@@ -17,7 +19,8 @@
 ```
 ## Unit test
 * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```cd project_dev-tools_server && npm run test```
-``` stage('Unit test') {
+``` 
+stage('Unit test') {
             steps {
                 sh 'cd project_dev-tools_server && npm run test'
                 publishHTML target: [
@@ -41,7 +44,8 @@
 ```
 ## Component test
 * Stage 4
-```  stage('Component test') {
+```  
+stage('Component test') {
             steps {
                 echo 'npm run component test'
                 publishHTML target: [
@@ -78,7 +82,8 @@ stage("Code coverage report") {
 ```
 ## Deploy
 * Stage 6 ทำการ Deploy โปรเจค
-``` stage('Deploy') {
+``` 
+stage('Deploy') {
             steps {
                 echo 'Deploy'
             }
