@@ -9,20 +9,20 @@ FROM node:16.14-alpine
 ```
 WORKDIR /usr/app
 ```
-* 3. คัดลอกไฟล์ package.json และ package-lock.json เข้าไปยัง Working Directory
+* 3.คัดลอกไฟล์ package.json และ package-lock.json เข้าไปยัง Working Directory
 ```
 COPY package.json .
 COPY package-lock.json .
 ```
-* 4. ทำการ ติดตั้ง Dependencies ที่อยู่ใน package.json 
+* 4.ทำการ ติดตั้ง Dependencies ที่อยู่ใน package.json 
 ```
 RUN npm install
 ```
-* 5. จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
+* 5.จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
 ```
 COPY . .
 ```
-* 6. กำหนดคำสั่งสำหรับรัน container
+* 6.กำหนดคำสั่งสำหรับรัน container
 ```
 CMD ["npm", "start"]
 ```
@@ -36,43 +36,43 @@ FROM node:16.14-alpine
 ```
 WORKDIR /usr/app
 ```
-* 3. คัดลอกไฟล์ package.json และ package-lock.json เข้าไปยัง Working Directory
+* 3.คัดลอกไฟล์ package.json และ package-lock.json เข้าไปยัง Working Directory
 ```
 COPY package.json .
 COPY package-lock.json .
 ```
-* 4. ทำการ ติดตั้ง Dependencies ที่อยู่ใน package.json 
+* 4.ทำการ ติดตั้ง Dependencies ที่อยู่ใน package.json 
 ```
 RUN npm install
 ```
- * 5. จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
+ * 5.จะทำการคัดลอก Source code ทั้งหมดเข้าไปยัง Container Image
 ```
 COPY . .
 ```
- * 6. กำหนดคำสั่งสำหรับรัน container
+ * 6.กำหนดคำสั่งสำหรับรัน container
 ```
 CMD ["npm", "start"]
 ```
 
 ### Docker-compose
-  * 1. เลือกเวอร์ชั่นสำหรับ Docker-compose
+  * 1.เลือกเวอร์ชั่นสำหรับ Docker-compose
 ```
 version 3.7
 ```
- * 2. สร้าง Service ใน Docker-compose
+ * 2.สร้าง Service ใน Docker-compose
 ```
 server:
   app:
   back:
 ```
-* 3. การกำหนดค่าของ Service app
+* 3.การกำหนดค่าของ Service app
 ```
     container_name: frontend
     restart: always
     build: ./project_dev-tools_frontend
     ports: ['8080:8080']
 ```
- * การกำหนดค่าของ Service back
+ * 4.การกำหนดค่าของ Service back
 ```
     container_name: backend
     restart: always
