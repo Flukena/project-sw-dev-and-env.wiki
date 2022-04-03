@@ -54,7 +54,8 @@ stage('Coverage test report Unit test') {
 ```
 ## Component test
 * Stage 6
-```  stage('Component test') {
+```  
+stage('Component test') {
             steps {
                 echo 'npm run component test'
             }
