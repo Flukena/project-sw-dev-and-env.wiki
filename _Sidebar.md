@@ -26,6 +26,7 @@
   * [[Update pipeline]]
     * [[Frontend]]
     * [[Backend]]
+  * [[สรุป Dockerfile]]
 # Others
 * [[Home]]
 * [[Member]]
