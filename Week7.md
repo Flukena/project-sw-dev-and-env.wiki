@@ -11,9 +11,9 @@ Date | Build | Build success | Build failure
 
 Docker Image
 
-app : https://hub.docker.com/r/flukgoza/projectswdevandenv_app
+app : https://hub.docker.com/r/flukgoza/team-7-frontend
 
-back : https://hub.docker.com/r/flukgoza/projectswdevandenv_back
+back : https://hub.docker.com/r/flukgoza/team-7-backend/tags
 
 ## Line Change & Commit on Wiki
 ID | ชื่อ | Line Change (%) | Commit (%)
