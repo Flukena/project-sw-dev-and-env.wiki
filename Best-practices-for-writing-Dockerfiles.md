@@ -1,0 +1,2 @@
+## 1 .dockerignore
+### ใช้งาน ```.dockerignore ``` เพื่อลดการโหลดไฟล์ที่ไม่จำเป็นเพื่อลดเวลาในการ Build file โดยการ ​​สร้าง .dockerignore ใน directory เดียวกันกับ Dockerfile แล้วใส่ path ของไฟล์ที่ไม่ต้องใช้ในการ build เข้าไป
