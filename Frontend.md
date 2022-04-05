@@ -23,23 +23,26 @@ stage('Download dependency') {
 ``` 
 stage('Unit test') {
             steps {
-                sh 'cd project_dev-tools_frontend && npm run test:unit'
+                dir('./project_dev-tools_frontend') {
+                    sh 'npm run test:unit'
+                }
                 publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: "./project_dev-tools_frontend/coverage/lcov-report",
                         reportFiles: "index.html",
-                        reportName: 'Coverage Unit Test Report'
-                ]
-                publishHTML target: [
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: "./project_dev-tools_frontend/coverage",
                         reportFiles: "report.html",
                         reportName: 'Unit Test Report'
-                ]
+                    ]
             }
         }
 ```
@@ -62,10 +65,27 @@ stage('Component test') {
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: "./project_dev-tools_frontend/coverage",
+                stage('Component test') {
+            steps {
+                sh 'cd project_dev-tools_frontend && npm run cypress:run'
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Coverage Component Test Report'
+                ]
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
                         reportFiles: "report.html",
                         reportName: 'Component Test Report'
                 ]
             }
+            
         }
 ```
 ## Code coverage report
