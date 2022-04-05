@@ -4,8 +4,7 @@
 ``` 
 stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/Flukena/project-sw-dev-and-env.git'
-            }
+                checkout scm            }
         }
 ```
 ## Download dependency
@@ -27,7 +26,7 @@ stage('Unit test') {
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./coverage/lcov-report",
+                        reportDir: "./project_dev-tools_server/coverage/lcov-report",
                         reportFiles: "index.html",
                         reportName: 'Coverage Unit Test Report'
                 ]
@@ -35,7 +34,7 @@ stage('Unit test') {
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./coverage",
+                        reportDir: "./project_dev-tools_server/coverage",
                         reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                 ]
@@ -52,7 +51,7 @@ stage('Component test') {
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./coverage/lcov-report",
+                        reportDir: "./project_dev-tools_server/coverage/lcov-report",
                         reportFiles: "index.html",
                         reportName: 'Coverage Component Test Report'
                 ]
@@ -60,7 +59,7 @@ stage('Component test') {
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./coverage",
+                        reportDir: "./project_dev-tools_server/coverage",
                         reportFiles: "report.html",
                         reportName: 'Component Test Report'
                 ]
