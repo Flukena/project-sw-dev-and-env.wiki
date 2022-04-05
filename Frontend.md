@@ -51,22 +51,6 @@ stage('Unit test') {
 ```  
 stage('Component test') {
             steps {
-                sh 'cd project_dev-tools_frontend && npm cypress:run'
-                publishHTML target: [
-                        allowMissing: false,
-                        alwaysLinkToLastBuild: false,
-                        keepAll: true,
-                        reportDir: "./project_dev-tools_frontend/coverage/lcov-report",
-                        reportFiles: "index.html",
-                        reportName: 'Coverage Component Test Report'
-                ]
-                publishHTML target: [
-                        allowMissing: false,
-                        alwaysLinkToLastBuild: false,
-                        keepAll: true,
-                        reportDir: "./project_dev-tools_frontend/coverage",
-                stage('Component test') {
-            steps {
                 sh 'cd project_dev-tools_frontend && npm run cypress:run'
                 publishHTML target: [
                         allowMissing: false,
