@@ -4,7 +4,7 @@
 ``` 
 stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/Flukena/project-sw-dev-and-env.git'
+                checkout scm
             }
         }
 ```
@@ -13,6 +13,7 @@ stage('Pull code') {
 ``` 
 stage('Download dependency') {
             steps {
+                sh 'cd project_dev-tools_frontend && rm -rf node_modules/'
                 sh 'cd project_dev-tools_frontend && npm install'
             }
         }
