@@ -19,27 +19,27 @@ stage('Download dependency') {
         }
 ```
 ## Unit test
-* Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```cd project_dev-tools_frontend && npm run test```
+* Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```npm run test:unit```
+  * Stage 3.1 สร้าง Unit Test Report
+  * Stage 3.2 สร้าง Unit Test Coverage Report
 ``` 
 stage('Unit test') {
             steps {
                 dir('./project_dev-tools_frontend') {
-                    sh 'npm run test:unit'
-                }
+                sh 'npm run test:unit'
                 publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./project_dev-tools_frontend/coverage/lcov-report",
+                        reportDir: "./coverage/lcov-report",
                         reportFiles: "index.html",
                         reportName: 'Unit Test Coverage Report'
-                    ]
-
+                ]
                     publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./project_dev-tools_frontend/coverage",
+                        reportDir: "./coverage",
                         reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                     ]
@@ -47,11 +47,14 @@ stage('Unit test') {
         }
 ```
 ## Component test
-* Stage 4
+* Stage 4 ทำการทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง ```npm run cypress:run```
+  * Stage 3.1 สร้าง Component Test Report
+  * Stage 3.2 สร้าง Component Test Coverage Report
 ```  
 stage('Component test') {
             steps {
-                sh 'cd project_dev-tools_frontend && npm run cypress:run'
+                dir('./project_dev-tools_frontend')  {
+                sh 'npm run cypress:run'
                 publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
@@ -69,11 +72,11 @@ stage('Component test') {
                         reportName: 'Component Test Report'
                 ]
             }
-            
+            }
         }
 ```
 ## Code coverage report
-* stage 5
+* stage 5 ทำการสร้าง Code coverage report
 ```
 stage("Code coverage report") {
             steps {
