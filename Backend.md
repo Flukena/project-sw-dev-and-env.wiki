@@ -17,32 +17,37 @@ stage('Download dependency') {
         }
 ```
 ## Unit test
-* Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```cd project_dev-tools_server && npm run test```
+* Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง ```npm run test```
+  * Stage 3.1 สร้าง Unit Test Report
+  * Stage 3.2 สร้าง Unit Test Coverage Report
 ``` 
 stage('Unit test') {
             steps {
-                sh 'cd project_dev-tools_server && npm run test'
-                publishHTML target: [
+                dir('./project_dev-tools_server') {
+                    sh 'npm run test'
+
+                    publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./project_dev-tools_server/coverage/lcov-report",
+                        reportDir: "./coverage/lcov-report",
                         reportFiles: "index.html",
                         reportName: 'Coverage Unit Test Report'
                 ]
-                publishHTML target: [
+                    publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
-                        reportDir: "./project_dev-tools_server/coverage",
+                        reportDir: "./coverage",
                         reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                 ]
+                }
             }
         }
 ```
 ## Component test
-* Stage 4
+* Stage 4 ทำการทดสอบในรูปแบบของ Component test
 ```  
 stage('Component test') {
             steps {
@@ -67,11 +72,11 @@ stage('Component test') {
         }
 ```
 ## Code coverage report
-* stage 5
+* stage 5 ทำการสร้าง Code coverage report
 ```
 stage("Code coverage report") {
             steps {
-                clover(cloverReportDir: 'project_dev-tools_frontend/coverage', cloverReportFileName: 'clover.xml',
+                clover(cloverReportDir: 'project_dev-tools_server/coverage', cloverReportFileName: 'clover.xml',
                     healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
                     unhealthyTarget: [methodCoverage: 50, conditionalCoverage: 50, statementCoverage: 50],
                     failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
