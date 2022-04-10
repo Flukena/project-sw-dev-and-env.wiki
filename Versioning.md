@@ -1,9 +1,9 @@
-Versioning
+# Versioning
 
-Versioning Strategy
+## Versioning Strategy
 โดยในส่วนของโปรเจกต์นี้จะใช้แบบ semantic versioning ใน frontend และ backend  โดยจะใช้ในส่วนของ Jenkins ในการทำ
 
-Semantic versioning
+## Semantic versioning
 คือรูปแบบในการกำหนด version ของ software ที่กำลังถูก release โดยจะมีชุดตัวเลข 3 หลักในการบอก version โดยแต่ละหลักจะแบ่งได้ดังนี้
 
 Major (ตัวเลขหน้าสุด)
