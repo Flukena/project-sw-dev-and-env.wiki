@@ -1,6 +1,6 @@
 ## Versioning
 * [[Versioning]]
-## Update pipeline
+## Update pipeline http://128.199.188.21:8080
 * [[Update pipeline]]  
 
 ## Deploy ไปยังเครื่อง server ที่กำหนดให้
