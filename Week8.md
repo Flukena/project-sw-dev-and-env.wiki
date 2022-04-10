@@ -1,6 +1,11 @@
+## Versioning
 * [[Versioning]]
-
+## Update pipeline
 * [[Update pipeline]]  
+
+## Deploy ไปยังเครื่อง server ที่กำหนดให้
+ * Frontend : http://159.65.12.177:8660/tasks
+ * Backend  : http://159.223.45.216:1111/tasks
 
 ## สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/04/03 - 2022/04/12) 
 
