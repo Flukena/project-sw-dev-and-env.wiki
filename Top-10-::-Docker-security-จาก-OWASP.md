@@ -31,7 +31,8 @@
 
 # การนำไปใช้
 * Frontend
-  * FROM node:16-alpine => ตรงกับ D8 - Container Image Integrity and Origin
+```
+  FROM node:16-alpine => ตรงกับ D8 - Container Image Integrity and Origin
 
 RUN mkdir -p /usr/src/app
 WORKDIR /usr/src/app
@@ -44,8 +45,10 @@ COPY . .
 RUN npm run build
 EXPOSE 3000 => ตรงกับ D05 - Maintain Security Contexts
 CMD npm run start
+```
 * Backend
- *FROM node:16-alpine => ตรงกับ D8 - Container Image 
+```
+ FROM node:16-alpine => ตรงกับ D8 - Container Image 
 WORKDIR /app
 
 COPY package.json ./
@@ -56,3 +59,4 @@ COPY . .
 
 EXPOSE 8080 => ตรงกับ D05 - Maintain Security Contexts
 CMD [ "node", "server.js" ]
+```
