@@ -2,8 +2,8 @@
 * [[Update pipeline]]  
 
 ## New Feature
-* [[New Feature]]
-
+* [[New Feature | Flow ดูข้อมูลเหรียญ]]
+  
 ### Before
 ID | ชื่อ | Line Change (%) | Commit (%) 
 :---: | :---: | :--- | :--- 
@@ -23,6 +23,9 @@ ID | ชื่อ | Line Change (%) | Commit (%)
 62070210 | สุระวิชญ์ ศุภรฤทัย |4%|10%
 
 ## สรุป
+* [[สุรป Top 10 :: Docker security จาก OWASP]]
+* [[สรุปเรื่องของ 12-factor]]
+* [[สรุปเรื่องของ 12-factor with docker]]
 
 ## สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/04/11 - 2022/04/17) 
 Date | Build | Build success | Build failure 
