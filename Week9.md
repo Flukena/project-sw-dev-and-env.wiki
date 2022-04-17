@@ -1,5 +1,8 @@
 ## Update pipeline http://128.199.188.21:8080
 * [[Update pipeline]]  
+* Deploy ไปยังเครื่อง server ที่กำหนดให้
+ * Frontend : http://159.65.12.177:8660/tasks
+ * Backend  : http://159.223.45.216:1111/tasks
 
 ## New Feature
 * [[New Feature | Flow ดูข้อมูลเหรียญ]]
