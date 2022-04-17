@@ -34,7 +34,7 @@
     * [[Frontend]]
     * [[Backend]]
   * [[New Feature | Flow ดูข้อมูลเหรียญ]]
-  * [[สุรป Top 10 :: Docker security จาก OWASP]]
+  * [[Top 10 :: Docker security จาก OWASP]]
   * [[สรุปเรื่องของ 12-factor]]
   * [[สรุปเรื่องของ 12-factor with docker]]
 # Others
