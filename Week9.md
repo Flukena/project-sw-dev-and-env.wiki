@@ -43,7 +43,7 @@ Date | Build | Build success | Build failure
 ### backend
 Date | Build | Build success | Build failure 
 :---: | :---: | :--- | :--- 
-2022/04/11 | 0 | 0 | 0
+2022/04/11 | 2 | 1 | 1
 2022/04/12 | 0 | 0 | 0 
 2022/04/13 | 0 | 0 | 0 
 2022/04/14 | 0 | 0 | 0 
