@@ -1,3 +1,4 @@
+# สรุป
 * D01 - Secure User Mapping
   * ไม่ควร Run Application Image ไว้บน Root
 
@@ -27,3 +28,5 @@
 
 * D10  Logging
   * ควรมีการเก็บ Log ในทุก ๆ การกระทำที่เกิดขึ้นบน Container และต้องสามารถ Remote เข้ามาดู Log ตัวนั้นได้เช่นกัน
+
+# การนำไปใช้
