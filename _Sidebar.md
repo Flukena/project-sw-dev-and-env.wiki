@@ -30,7 +30,13 @@
 * [[Week8]]
   * [[Versioning]]
 * [[Week9]]
+  * [[Update pipeline]]
+    * [[Frontend]]
+    * [[Backend]]
+  * [[New Feature]]
   * [[สุรป Top 10 :: Docker security จาก OWASP]]
+  * [[สรุปเรื่องของ 12-factor]]
+  * [[สรุปเรื่องของ 12-factor with docker]]
 # Others
 * [[Home]]
 * [[Member]]
