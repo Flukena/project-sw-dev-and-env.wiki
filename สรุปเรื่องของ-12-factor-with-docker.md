@@ -25,3 +25,33 @@
   * admin processes ควรถูกมองว่าเป็นกระบวนการแบบ one -off process
 
 ## ตัวอย่างการนำไปใช้ 12-Factor with Docker
+* Frontend
+```
+FROM node:16-alpine
+
+RUN mkdir -p /usr/src/app
+WORKDIR /usr/src/app
+COPY package.json . => Factor ที่ 2
+COPY package-lock.json . => Factor ที่ 2
+RUN npm install
+
+COPY . .
+
+RUN npm run build => Factor ที่ 5
+EXPOSE 3000 => Factor ที่ 7
+CMD npm run start 
+```
+* Backend
+```
+FROM node:16-alpine
+WORKDIR /app
+
+COPY package.json ./ => Factor ที่ 2
+
+RUN npm install --production
+
+COPY . .
+
+EXPOSE 8080 => Factor ที่ 7
+CMD [ "node", "server.js" ]
+```
