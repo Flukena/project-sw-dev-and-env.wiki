@@ -6,6 +6,7 @@
 
 ## New Feature
 * [[New Feature | Flow ดูข้อมูลเหรียญ]]
+* เพิ่มการดูข้อมูลเหรียญต่างๆเข้ามาใน feature
   
 ### Before
 ID | ชื่อ | Line Change (%) | Commit (%) 
