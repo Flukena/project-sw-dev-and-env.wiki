@@ -23,7 +23,7 @@ ID | ชื่อ | Line Change (%) | Commit (%)
 62070210 | สุระวิชญ์ ศุภรฤทัย |4%|10%
 
 ## สรุป
-* [[สุรป Top 10 :: Docker security จาก OWASP]]
+* [[Top 10 :: Docker security จาก OWASP]]
 * [[สรุปเรื่องของ 12-factor]]
 * [[สรุปเรื่องของ 12-factor with docker]]
 
