@@ -1,29 +1,27 @@
-## ตัวอย่างการนำไปใช้ 12-Factor with Docker
+## สรุป 12-Factor with Docker
 * Codebase
-  * ใช้กำหนด Git Versioning
+  * หนึ่ง Codebase ใช้สำหรับ Deployment หลายๆตัว
 * Dependencies
-  * ประกาศ Dependencies ใน package.json
+  * ต้องมีการระบุversionและแยกออกจากกัน
 * Configuration
-  * Frontend มีการกำหนด Config ใน vue.config.js
-  * Backend มีการกำหนด Config ใน .env
+  * ควรเก็บค่า config แยกไว้ในแต่ละ Environment
 * External Services
-  * การบริการภายนอกที่แอปพลิเคชันใช้คือฐานข้อมูล Firebase Firestore
+  * ทำให้แน่ใจว่า application เชื่อมต่อกับ service แบบ loosely coupled หากเกิดความจำเป็นก็สามารถเปลี่ยนได้อย่างสะดวก
 * Build / Release / Run
-  * มีไฟล์ Dockerfile ในการกำหนดขั้นตอนการสร้าง
-  * มีไฟล Docker-Compose เพื่อกำหนดค่าการปล่อย
-  * หลังจาก Build Image ด้วย Docker-Compose เสร็จจะสั่ง Run Container ให้พร้อมใช้งานได้เลย
+  * build, release, run ควรแแยกออกจากกัน
 * Processes Application
-  * --
+  * ข้อมูลต้องมีการเก็บไว้ใน stateful resources อย่างปลอดภัย
 * Port Binding
-  * มีการกำหนด Port ภายในไฟล์ Docker-Compose
-  * มีการกำหนด Port ภายในของ Backend ด้วย Express.js
+  * host มีหน้าที่รับผิดชอบในการกำหนดเส้นทางคำขอไปยังแอปพลิเคชั่นที่ถูกต้องผ่านการport mapping
 * Concurrency
-  * มี Process Model แบบเดียวคือ Http Server
+  * แต่ละกระบวนการต้องสามรถปรับขนาดได้ และมี internal multiplexing เป็นของตัวเอง
 * Disposability
-  * --
+  * แต่ละ process ของแอปพลิเคชั่นควรจัดการได้
 * Dev / Prod Parity
-  * ไฟล์ Docker-Compose รันบน Docker Host
+  * Environments ทั้งหมดควรมีความคล้ายคลึงกันมากที่สุด
 * Logs
-  * --
+  * แอปพลิเคชั่นไม่ควรจัดการ log ลงเครื่องแต่ควรเขียนแบบ stdout / stderr
 * Admin processes
-  * --
+  * admin processes ควรถูกมองว่าเป็นกระบวนการแบบ one -off process
+
+## ตัวอย่างการนำไปใช้ 12-Factor with Docker
